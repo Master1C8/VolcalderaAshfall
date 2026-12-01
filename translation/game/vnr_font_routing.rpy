@@ -64,11 +64,21 @@ init 31 python:
         return Transform(text, rotate=angle, rotate_pad=False, zoom=zoom, xoffset=xoffset,
                          yoffset=yoffset, subpixel=True, align=(0.5, 0.5))
 
+# The nested continue marker can extend left of the last RTL glyph.
+# Reserve room at that edge while keeping the right edge fixed.
+define vnr_rtl_dialogue_inset = 24
+
 translate ar style say_dialogue:
     textalign 1.0
+    xpos gui.dialogue_xpos + vnr_rtl_dialogue_inset
+    xsize gui.dialogue_width - vnr_rtl_dialogue_inset
 
 translate fa style say_dialogue:
     textalign 1.0
+    xpos gui.dialogue_xpos + vnr_rtl_dialogue_inset
+    xsize gui.dialogue_width - vnr_rtl_dialogue_inset
 
 translate he style say_dialogue:
     textalign 1.0
+    xpos gui.dialogue_xpos + vnr_rtl_dialogue_inset
+    xsize gui.dialogue_width - vnr_rtl_dialogue_inset
