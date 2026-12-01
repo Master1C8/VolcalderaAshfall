@@ -1,0 +1,702 @@
+[
+  {
+    "id": "va-james",
+    "priority": "P0",
+    "term": "James",
+    "meaning": "Male; he/him. Human player character and first-person narrator. His narration is colloquial, profane and self-critical.",
+    "category": "Character"
+  },
+  {
+    "id": "va-ashley",
+    "priority": "P0",
+    "term": "Ashley",
+    "meaning": "Female; she/her. Raptor dancer and housemate. Vanette calls her Ash. Preserve the masked speaker label before each recognition.",
+    "category": "Character"
+  },
+  {
+    "id": "va-vanette",
+    "priority": "P0",
+    "term": "Vanette",
+    "meaning": "Female; she/her. Carnotaurus landlady and Melvin's sister. Called Vanny by friends.",
+    "category": "Character"
+  },
+  {
+    "id": "va-coral",
+    "priority": "P0",
+    "term": "Coral",
+    "meaning": "Female; she/her. Shark housemate and windsurfing instructor. Uses the local greeting Aloha.",
+    "category": "Character"
+  },
+  {
+    "id": "va-polly",
+    "priority": "P0",
+    "term": "Polly",
+    "meaning": "Female; she/her. Gecko housemate and online artist. Uses fandom shorthand and excited repetitions or elongations.",
+    "category": "Character"
+  },
+  {
+    "id": "va-melvin",
+    "priority": "P0",
+    "term": "Melvin",
+    "meaning": "Male; he/him. James's college roommate and Vanette's brother. Uses ironic internet slang, including Chad.",
+    "category": "Character"
+  },
+  {
+    "id": "va-cathy",
+    "priority": "P0",
+    "term": "Cathy",
+    "meaning": "Female; she/her. James's former girlfriend. He still calls her his girlfriend later. She rejects his pet name Kitty.",
+    "category": "Character"
+  },
+  {
+    "id": "va-quandale",
+    "priority": "P1",
+    "term": "Quandale",
+    "meaning": "Male; he/him. Football player at the party. James makes up this nickname when he cannot remember his real name.",
+    "category": "Character"
+  },
+  {
+    "id": "va-gerome",
+    "priority": "P1",
+    "term": "Gerome",
+    "meaning": "He/him; masculine agreement. Keep his name hidden until he introduces himself. Distinguish his stammer from the effect of his prosthetic.",
+    "category": "Character"
+  },
+  {
+    "id": "va-stonecastle",
+    "priority": "P1",
+    "term": "Stonecastle",
+    "meaning": "Male; he/him. Construction employer. Addressed as Mister Stonecastle or Mr. Stonecastle.",
+    "category": "Character"
+  },
+  {
+    "id": "va-store-owner",
+    "priority": "P1",
+    "term": "Store Owner",
+    "meaning": "Male; he/him. Older shopkeeper, also called the clerk. He calls James Jonny, as does Stonecastle.",
+    "category": "Character"
+  },
+  {
+    "id": "va-unknown-lawn-voice",
+    "priority": "P1",
+    "term": "???",
+    "meaning": "Voice heard from the lawn scene. Gender and pronouns unestablished; keep the anonymous label and use neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "va-unknown-party-upstairs",
+    "priority": "P1",
+    "term": "???",
+    "meaning": "Unidentified upstairs party voice. Gender and pronouns unestablished; keep the anonymous label and use neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "va-unknown-party-arrival",
+    "priority": "P1",
+    "term": "???",
+    "meaning": "Unattributed crowd remarks when the dancer arrives. Speaker count, gender and pronouns unestablished; keep the anonymous label and use neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "va-unknown-party-dance",
+    "priority": "P1",
+    "term": "???",
+    "meaning": "Unattributed heckling during the dance. Speaker count, gender and pronouns unestablished; keep the anonymous label and use neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "va-unknown-party-refill",
+    "priority": "P1",
+    "term": "???",
+    "meaning": "Unidentified party voice as James leaves to refill his drink. Gender and pronouns unestablished; keep the anonymous label and use neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "va-unknown-party-kitchen",
+    "priority": "P1",
+    "term": "???",
+    "meaning": "Unidentified party voice in the kitchen exchange. Gender and pronouns unestablished; keep the anonymous label and use neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "va-unknown-party-emergency",
+    "priority": "P1",
+    "term": "???",
+    "meaning": "Unattributed party exclamations during the emergency. Speaker count, gender and pronouns unestablished; keep the anonymous label and use neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "va-unknown-trailer-narrator",
+    "priority": "P1",
+    "term": "???",
+    "meaning": "Unidentified TV trailer narrator. Gender and pronouns unestablished; keep the anonymous label and use neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "va-rigel",
+    "priority": "P1",
+    "term": "Rigel",
+    "meaning": "He/him. Household cat; Polly presents him as their kitty.",
+    "category": "Character"
+  },
+  {
+    "id": "va-ms-hubbard",
+    "priority": "P1",
+    "term": "Ms. Hubbard",
+    "meaning": "Female; she/her. Ashley's childhood teacher. Preserve the title Ms.",
+    "category": "Character"
+  },
+  {
+    "id": "va-tom",
+    "priority": "P1",
+    "term": "Tom",
+    "meaning": "He/him; masculine agreement. Ashley's childhood letter imagines asking him to the school dance and marrying him.",
+    "category": "Character"
+  },
+  {
+    "id": "va-ash",
+    "priority": "P1",
+    "term": "Ash",
+    "meaning": "Vanette's short form of Ashley; she/her.",
+    "category": "Character alias"
+  },
+  {
+    "id": "va-vanny",
+    "priority": "P1",
+    "term": "Vanny",
+    "meaning": "Friends' short form of Vanette; she/her.",
+    "category": "Character alias"
+  },
+  {
+    "id": "va-kitty",
+    "priority": "P1",
+    "term": "Kitty",
+    "meaning": "James's rejected pet name for Cathy; keep distinct from Polly's common noun kitty for Rigel.",
+    "category": "Character alias"
+  },
+  {
+    "id": "va-jonny",
+    "priority": "P1",
+    "term": "Jonny",
+    "meaning": "Wrong name for James used by the Store Owner and repeated by Stonecastle. Preserve the mistake.",
+    "category": "Character alias"
+  },
+  {
+    "id": "va-lovebug",
+    "priority": "P2",
+    "term": "lovebug",
+    "meaning": "Polly's bug-girl original character; she/her. The script uses a lowercase epithet.",
+    "category": "Fiction within the story"
+  },
+  {
+    "id": "va-volcaldera-ashfall",
+    "priority": "P0",
+    "term": "Volcaldera Ashfall",
+    "meaning": "Game title. Use Volcaldera Ashfall DEMO only where the build label calls for it.",
+    "category": "Game and chapters"
+  },
+  {
+    "id": "va-rock-bottom",
+    "priority": "P0",
+    "term": "Rock Bottom",
+    "meaning": "Chapter 1 title and a recurring metaphor for personal collapse. Preserve the link with climbing back up.",
+    "category": "Game and chapters"
+  },
+  {
+    "id": "va-new-life",
+    "priority": "P0",
+    "term": "New Life",
+    "meaning": "Chapter 2 title.",
+    "category": "Game and chapters"
+  },
+  {
+    "id": "va-new-job-and-new-bite",
+    "priority": "P0",
+    "term": "New Job and New Bite",
+    "meaning": "Chapter 3 title. Bite denotes Ashley's literal bite; preserve the repeated New if idiomatic.",
+    "category": "Game and chapters"
+  },
+  {
+    "id": "va-volcaldera-bluffs",
+    "priority": "P0",
+    "term": "Volcaldera Bluffs",
+    "meaning": "Large city across the water from Manu Ahi; James calls it the city.",
+    "category": "Place"
+  },
+  {
+    "id": "va-manu-ahi",
+    "priority": "P0",
+    "term": "Manu Ahi",
+    "meaning": "Island where James moves. Use the same name in the welcome sign and dialogue.",
+    "category": "Place"
+  },
+  {
+    "id": "va-skin-row",
+    "priority": "P1",
+    "term": "Skin Row",
+    "meaning": "Human enclave in Volcaldera Bluffs. The name appears to echo Skid Row and foregrounds skin in the human–dino divide.",
+    "category": "Place"
+  },
+  {
+    "id": "va-sundown-shores",
+    "priority": "P1",
+    "term": "Sundown Shores",
+    "meaning": "Street in the house address 31 Sundown Shores.",
+    "category": "Place"
+  },
+  {
+    "id": "va-volcaldera-university",
+    "priority": "P1",
+    "term": "Volcaldera University",
+    "meaning": "University referred to as VU. The dialogue hesitates over the expansion before naming it.",
+    "category": "Organization"
+  },
+  {
+    "id": "va-vu",
+    "priority": "P1",
+    "term": "VU",
+    "meaning": "Initialism for Volcaldera University; Quandale uses it before James recalls the full name.",
+    "category": "Organization"
+  },
+  {
+    "id": "va-fins-windsurf-school",
+    "priority": "P1",
+    "term": "Fin’s windsurf school",
+    "meaning": "Coral's workplace; the artwork reads FIN'S WINDSURF SCHOOL.",
+    "category": "Place"
+  },
+  {
+    "id": "va-happy-flowers",
+    "priority": "P1",
+    "term": "Happy Flowers",
+    "meaning": "Lettering on the Store Owner's apron. Preserve the brand across both sprite variants.",
+    "category": "Place"
+  },
+  {
+    "id": "va-la-kings",
+    "priority": "P1",
+    "term": "La King’s",
+    "meaning": "Landmark the Store Owner uses to direct James to Stonecastle.",
+    "category": "Place"
+  },
+  {
+    "id": "va-welcome-to-manu-ahi",
+    "priority": "P2",
+    "term": "Welcome to Manu Ahi",
+    "meaning": "Arrival sign on the island approach.",
+    "category": "Sign and UI"
+  },
+  {
+    "id": "va-welcome-to-volcaldera",
+    "priority": "P2",
+    "term": "Welcome to Volcaldera!",
+    "meaning": "Default chapter heading in the save screen.",
+    "category": "Sign and UI"
+  },
+  {
+    "id": "va-welcome-to-paradise",
+    "priority": "P2",
+    "term": "WELCOME TO PARADISE!",
+    "meaning": "Baked-in greeting on the save-slot postcard artwork.",
+    "category": "Sign and UI"
+  },
+  {
+    "id": "va-postcard",
+    "priority": "P2",
+    "term": "POSTCARD",
+    "meaning": "Baked-in heading on the save-slot postcard backing.",
+    "category": "Sign and UI"
+  },
+  {
+    "id": "va-dino",
+    "priority": "P0",
+    "term": "dino",
+    "meaning": "Colloquial short form for dinosaur people, ranging from neutral shorthand to derision.",
+    "category": "World and species"
+  },
+  {
+    "id": "va-dinosaur",
+    "priority": "P0",
+    "term": "dinosaur",
+    "meaning": "Full ordinary term for dinosaur people.",
+    "category": "World and species"
+  },
+  {
+    "id": "va-saurian",
+    "priority": "P1",
+    "term": "saurian",
+    "meaning": "Alternate term for dinosaur people; James uses it in narration and wary speech.",
+    "category": "World and species"
+  },
+  {
+    "id": "va-human",
+    "priority": "P0",
+    "term": "human",
+    "meaning": "A distinct group in the setting. Polly sometimes capitalizes Humans while talking about them.",
+    "category": "World and species"
+  },
+  {
+    "id": "va-lizard",
+    "priority": "P1",
+    "term": "lizard",
+    "meaning": "Blunt colloquial label for dino characters in James's and Quandale's speech.",
+    "category": "World and species"
+  },
+  {
+    "id": "va-carnotaurus",
+    "priority": "P1",
+    "term": "Carnotaurus",
+    "meaning": "Species Melvin explicitly names for Vanette.",
+    "category": "World and species"
+  },
+  {
+    "id": "va-raptor",
+    "priority": "P1",
+    "term": "raptor",
+    "meaning": "Developer's species descriptor for Ashley.",
+    "category": "World and species"
+  },
+  {
+    "id": "va-gecko",
+    "priority": "P1",
+    "term": "gecko",
+    "meaning": "Developer's species descriptor for Polly.",
+    "category": "World and species"
+  },
+  {
+    "id": "va-shark-girl",
+    "priority": "P1",
+    "term": "shark girl",
+    "meaning": "James's description of Coral. Preserve the shark reference in this scene.",
+    "category": "World and species"
+  },
+  {
+    "id": "va-mixed-race",
+    "priority": "P1",
+    "term": "mixed race",
+    "meaning": "James's startled reaction to Melvin's family. The scene concerns human and dino parentage.",
+    "category": "World and species"
+  },
+  {
+    "id": "va-dino-fear",
+    "priority": "P1",
+    "term": "dino fear",
+    "meaning": "Melvin's informal wording for James's fear of dinosaurs. Vanette separately calls it a phobia.",
+    "category": "World and species"
+  },
+  {
+    "id": "va-beard-box",
+    "priority": "P1",
+    "term": "beard-box",
+    "meaning": "Narration's term for Melvin's grooming gift. The packaging reads BEARDBOX.",
+    "category": "Story object"
+  },
+  {
+    "id": "va-narcan",
+    "priority": "P1",
+    "term": "Narcan",
+    "meaning": "Brand name of the medication used during Ashley's overdose scene.",
+    "category": "Story object"
+  },
+  {
+    "id": "va-tylenol",
+    "priority": "P2",
+    "term": "Tylenol",
+    "meaning": "Brand name of the pain reliever Vanette gives James.",
+    "category": "Story object"
+  },
+  {
+    "id": "va-first-aid-kit",
+    "priority": "P2",
+    "term": "first aid kit",
+    "meaning": "Supplies Coral is sent to fetch after James is bitten.",
+    "category": "Story object"
+  },
+  {
+    "id": "va-spam",
+    "priority": "P1",
+    "term": "spam",
+    "meaning": "Canned meat in Ashley's island recipe; refers to the food brand.",
+    "category": "Story object"
+  },
+  {
+    "id": "va-prosthetic",
+    "priority": "P1",
+    "term": "prosthetic",
+    "meaning": "Gerome's prosthetic affects how he pronounces some consonants.",
+    "category": "Story object"
+  },
+  {
+    "id": "va-ashleys-letter",
+    "priority": "P1",
+    "term": "letter",
+    "meaning": "Ashley's childhood letter to her future self. Keep its child voice and ten-year condition.",
+    "category": "Story object"
+  },
+  {
+    "id": "va-ashleys-hymn",
+    "priority": "P1",
+    "term": "hymn",
+    "meaning": "Ashley's own unfinished composition. James calls it a poem before Ashley specifies hymn.",
+    "category": "Story object"
+  },
+  {
+    "id": "va-otohime",
+    "priority": "P1",
+    "term": "The Otohime and her Many Lovers",
+    "meaning": "Story title Polly uses as a comparison for James and Cathy.",
+    "category": "Fiction within the story"
+  },
+  {
+    "id": "va-uniform",
+    "priority": "P1",
+    "term": "uniform",
+    "meaning": "Ashley's joking term for movie-night pajamas. Forgetting them means doing the dishes.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-jammies",
+    "priority": "P2",
+    "term": "jammies",
+    "meaning": "Playful informal word for pajamas in Vanette's movie-night dialogue.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-aloha",
+    "priority": "P1",
+    "term": "Aloha",
+    "meaning": "Local greeting Coral uses when she meets James.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-shitty-takeout-scale",
+    "priority": "P1",
+    "term": "Shitty Takeout Scale",
+    "meaning": "James's mock rating scale for reheated takeout. Preserve the vulgar, mock-formal register.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-chad",
+    "priority": "P1",
+    "term": "Chad",
+    "meaning": "Internet archetype of a confident, dominant man in Melvin's advice.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-wahmen",
+    "priority": "P1",
+    "term": "wahmen",
+    "meaning": "Melvin's mocking respelling of women. Keep the intentional distortion.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-kanyesaurus",
+    "priority": "P1",
+    "term": "Kanyesaurus",
+    "meaning": "Dinosaur-name joke in Melvin's absurd voting line; the spelling transparently combines Kanye and -saurus.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-wageslave",
+    "priority": "P1",
+    "term": "wageslave",
+    "meaning": "Contemptuous slang for someone trapped in wage work; modifies job in James's line.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-womanstench",
+    "priority": "P1",
+    "term": "Womanstench",
+    "meaning": "James's crude coinage for the household smell of cat urine and weed.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-cold-turkey",
+    "priority": "P1",
+    "term": "cold turkey",
+    "meaning": "Stop using a substance abruptly. Ashley uses the idiom for James's plan and her own decision.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-weed",
+    "priority": "P2",
+    "term": "weed",
+    "meaning": "Colloquial cannabis in the household and party scenes.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-hotbox",
+    "priority": "P1",
+    "term": "hotbox",
+    "meaning": "Fill an enclosed space with cannabis smoke; Ashley uses it as a verb.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-malt-liquor",
+    "priority": "P2",
+    "term": "malt liquors",
+    "meaning": "Malt-based alcoholic drinks James mixes with energy drinks in the opening.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-oc",
+    "priority": "P1",
+    "term": "ocs",
+    "meaning": "Polly's shorthand for original characters.",
+    "category": "Fandom terminology"
+  },
+  {
+    "id": "va-rp",
+    "priority": "P1",
+    "term": "RP",
+    "meaning": "Roleplay in Polly's reference to fan blogs.",
+    "category": "Fandom terminology"
+  },
+  {
+    "id": "va-canon",
+    "priority": "P1",
+    "term": "canon",
+    "meaning": "What Polly accepts as part of her characters' official continuity.",
+    "category": "Fandom terminology"
+  },
+  {
+    "id": "va-human-therian",
+    "priority": "P1",
+    "term": "human therian",
+    "meaning": "Polly's self-description as a gecko who identifies as human. Preserve the reversal of the usual human-to-animal identification.",
+    "category": "Fandom terminology"
+  },
+  {
+    "id": "va-comms",
+    "priority": "P1",
+    "term": "comms",
+    "meaning": "Short for paid art commissions in Polly's speech.",
+    "category": "Fandom terminology"
+  },
+  {
+    "id": "va-commission-sheets",
+    "priority": "P2",
+    "term": "commission sheets",
+    "meaning": "Polly's listings for paid drawing slots.",
+    "category": "Fandom terminology"
+  },
+  {
+    "id": "va-animation-memes",
+    "priority": "P2",
+    "term": "animation memes",
+    "meaning": "Short meme animations featuring Polly's drawn characters.",
+    "category": "Fandom terminology"
+  },
+  {
+    "id": "va-infodumping",
+    "priority": "P1",
+    "term": "infodumping",
+    "meaning": "Polly's word for talking at length about a strong interest, used in an apology.",
+    "category": "Fandom terminology"
+  },
+  {
+    "id": "va-chapter-select",
+    "priority": "P1",
+    "term": "Chapter Select",
+    "meaning": "Opens the chapter picker; Start from... is the related main-menu entry.",
+    "category": "Interface"
+  },
+  {
+    "id": "va-history",
+    "priority": "P1",
+    "term": "History",
+    "meaning": "Dialogue backlog.",
+    "category": "Interface"
+  },
+  {
+    "id": "va-auto-forward-time",
+    "priority": "P1",
+    "term": "Auto-Forward Time",
+    "meaning": "Delay before automatically advancing dialogue.",
+    "category": "Interface"
+  },
+  {
+    "id": "va-after-choices",
+    "priority": "P1",
+    "term": "After Choices",
+    "meaning": "Toggle for continuing skip after player choices.",
+    "category": "Interface"
+  },
+  {
+    "id": "va-end-replay",
+    "priority": "P1",
+    "term": "End Replay",
+    "meaning": "Exits the current replay session.",
+    "category": "Interface"
+  },
+  {
+    "id": "va-choose-your-language",
+    "priority": "P1",
+    "term": "Choose Your Language",
+    "meaning": "Heading of the first-launch language picker.",
+    "category": "Interface"
+  },
+  {
+    "id": "va-show-mod-screenshots",
+    "priority": "P2",
+    "term": "Show Mod Screenshots",
+    "meaning": "Toggle for displaying mod screenshots.",
+    "category": "Interface"
+  },
+  {
+    "id": "va-sriracha-tuna",
+    "priority": "P2",
+    "term": "sriracha tuna",
+    "meaning": "Local tuna dish Coral offers at the house. Preserve the sriracha reference.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-seven-eleven",
+    "priority": "P2",
+    "term": "7/11",
+    "meaning": "Gerome's wording for the convenience-store chain.",
+    "category": "Place"
+  },
+  {
+    "id": "va-gatorade",
+    "priority": "P2",
+    "term": "gatorade",
+    "meaning": "Brand of sports drink Gerome offers; lowercase in his dialogue.",
+    "category": "Story object"
+  },
+  {
+    "id": "va-home-depot",
+    "priority": "P2",
+    "term": "Home Depot",
+    "meaning": "Hardware-store reference in Stonecastle's criticism of the materials.",
+    "category": "Organization"
+  },
+  {
+    "id": "va-looney-tunes",
+    "priority": "P2",
+    "term": "looney tunes",
+    "meaning": "Cartoon reference linking Melvin's wall gag, James's piano and the painted tunnel.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-full-ride",
+    "priority": "P1",
+    "term": "full-ride",
+    "meaning": "James's scholarship covering college costs; the idiom is financial.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-er",
+    "priority": "P2",
+    "term": "ER",
+    "meaning": "Hospital emergency room.",
+    "category": "Household and register"
+  },
+  {
+    "id": "va-rehab",
+    "priority": "P1",
+    "term": "rehab",
+    "meaning": "Vanette's informal reference to Ashley's recovery and withdrawal.",
+    "category": "Household and register"
+  }
+]

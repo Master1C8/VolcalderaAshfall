@@ -1,0 +1,12 @@
+--- a/game/screens.rpy
++++ b/game/screens.rpy
+@@ -628,0 +629,2 @@
++        if _preferences.language == "ru":
++            halaney = zing
+@@ -630 +632,2 @@
+-        t = Text(tagged, size=size, outlines=[])
++        layout_options = {"layout": "nobreak"} if _preferences.language == "ru" else {}
++        t = Text(tagged, size=size, outlines=[], **layout_options)
+@@ -720 +723 @@
+-            add format_menu_text(_("Load"), color="#4b89df", angle=2.0, size=100, xoffset=-12, yoffset=13, max_width=260) at menu_blend_multiply
++            add format_menu_text(_("Load"), color="#4b89df", angle=2.0, size=100, xoffset=-12, yoffset=(1 if _preferences.language == "ru" else 13), max_width=260) at menu_blend_multiply

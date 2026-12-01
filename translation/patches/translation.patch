@@ -1,0 +1,130 @@
+--- a/game/00src/translation.rpy
++++ b/game/00src/translation.rpy
+@@ -23,0 +24,13 @@
++    def vnr_choose_initial_language(code):
++        complete = [SetVariable("persistent.languaged_up", True), Return(True)]
++        if code in ("en", "es") or code in persistent.seenWarning:
++            return [Language(code)] + complete
++        return [SetVariable("vnr_pending_language", code), Language(code)]
++
++    def vnr_confirm_initial_language(code):
++        return [AddToSet(set=persistent.seenWarning, value=code),
++                SetVariable("vnr_pending_language", None),
++                SetVariable("persistent.languaged_up", True), Return(True)]
++
++default vnr_pending_language = None
++
+@@ -43 +56 @@
+-    frame:
++    modal True
+@@ -45,3 +58,19 @@
+-        background Transform("main_menu_waves_bg", matrixcolor=TintMatrix('#222'))
+-        
+-        padding (120, 40)
++    if vnr_pending_language is not None:
++        fixed:
++            style_prefix "confirm"
++            add "gui/overlay/confirm.png"
++            frame:
++                vbox:
++                    xalign 0.5
++                    yalign 0.5
++                    spacing 30
++                    label _(notice):
++                        style "confirm_prompt"
++                        xalign 0.5
++                    textbutton _("OK"):
++                        id "vnr_language_confirm"
++                        xalign 0.5
++                        activate_sound "audio/ui/snd_ui_click.wav"
++                        action vnr_confirm_initial_language(vnr_pending_language)
++    else:
++        frame:
+@@ -49,2 +78,4 @@
+-        vbox:
+-            # style_prefix "navigation"
++            background Transform("main_menu_waves_bg", matrixcolor=TintMatrix('#222'))
++
++            padding (120, 40)
++
+@@ -52,2 +83,4 @@
+-                label _("Choose Your Language") text_size 80
+-                add Null(0, 40)
++                # style_prefix "navigation"
++                vbox:
++                    label _("Choose Your Language") text_size 80
++                    add Null(0, 40)
+@@ -55,10 +88,10 @@
+-            vpgrid:
+-                if maxItems <= 4:
+-                    cols maxItems
+-                    rows 1
+-                else:
+-                    cols 4
+-                    rows maxRows
+-                #spacing 30
+-                draggable True
+-                mousewheel True
++                vpgrid:
++                    if maxItems <= 4:
++                        cols maxItems
++                        rows 1
++                    else:
++                        cols 4
++                        rows maxRows
++                    #spacing 30
++                    draggable True
++                    mousewheel True
+@@ -66,2 +99,2 @@
+-                if maxRows > 3:
+-                    scrollbars "vertical"
++                    if maxRows > 3:
++                        scrollbars "vertical"
+@@ -69,21 +102,18 @@
+-                for i in range(maxItems):
+-                    fixed:
+-                        xsize 400
+-                        ysize 300
+-                        vbox:
+-                            if i<len(languages):
+-                                text languages[i]["name"] at top
+-                                add Null(0,10)
+-                                imagebutton:
+-                                    idle darkie(languages[i]["image"])
+-                                    hover glowie(languages[i]["image"])
+-                                    action If(languages[i]["value"] in persistent.seenWarning or languages[i]["value"] == 'en' or languages[i]["value"] == "es", 
+-                                        true = [Language(languages[i]["value"]), SetVariable("persistent.languaged_up", True), Return()],
+-                                        # Important to change the language before calling notice. Otherwise it will be in english.
+-                                        false = [Language(languages[i]["value"]), AddToSet(set=persistent.seenWarning, value=languages[i]["value"]), SetVariable("persistent.languaged_up", True), Show(screen="OkPrompt", message=notice, action=[ Hide(), Return() ])]
+-                                        )
+-                                    at renpysdumb # Scales the imagebutton down. No, you can't just specify the zoom here. It has to be a defined transform.
+-                            else:
+-                                # Renpy seethes if a vpgrid doesn't have the exact maximum amount of items for some reason.
+-                                add Null(0,0)
+-                            at truecenter
++                    for i in range(maxItems):
++                        fixed:
++                            xsize 400
++                            ysize 300
++                            vbox:
++                                at truecenter
++                                if i < len(languages):
++                                    $ entry = languages[i]
++                                    $ code = entry["value"]
++                                    textbutton entry["name"]:
++                                        xsize 340
++                                        ysize 185
++                                        text_font vnr_endonym_font(code)
++                                        text_textalign 0.5
++                                        action vnr_choose_initial_language(code)
++                                else:
++                                    # Renpy seethes if a vpgrid doesn't have the exact maximum amount of items for some reason.
++                                    add Null(0,0)
+@@ -94,0 +125,2 @@
++            text_font vnr_endonym_font(lang["value"])
++            selected (_preferences.language == lang["value"])
+@@ -100,4 +131,0 @@
+-        if _preferences.language == lang["value"]:
+-            add glowie(lang["image"]) at icon
+-        else:
+-            add darkie(lang["image"]) at icon

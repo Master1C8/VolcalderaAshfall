@@ -1,0 +1,3 @@
+/translation/game/tl/**/*.rpy -text -whitespace
+/translation/patches/*.patch -text -whitespace
+/translation/OFL-*.txt -text -whitespace

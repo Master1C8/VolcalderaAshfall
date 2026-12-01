@@ -1,0 +1,51 @@
+--- a/game/00src/mod_menu.rpy
++++ b/game/00src/mod_menu.rpy
+@@ -717,0 +718,2 @@
++        # A composed message cannot defer translation of individual fragments.
++        translate_fragment = __ if _preferences.language == "ru" else _
+@@ -737 +739 @@
+-                return __("{color=#ff8b1f}Metadata in ") + mod_name + lang_code + _(" is formatted incorrectly. Check log.txt or console for more info.{/color}")
++                return __("{color=#ff8b1f}Metadata in ") + mod_name + lang_code + translate_fragment(" is formatted incorrectly. Check log.txt or console for more info.{/color}")
+@@ -739 +741 @@
+-            return __("{color=#ff8b1f}Mod's name in ") + mod_name + lang_code + _(" is not a string.{/color}")
++            return __("{color=#ff8b1f}Mod's name in ") + mod_name + lang_code + translate_fragment(" is not a string.{/color}")
+@@ -741 +743 @@
+-            return __("{color=#ff8b1f}Mod's label in ") + mod_name + lang_code + _(" is not a string.{/color}")
++            return __("{color=#ff8b1f}Mod's label in ") + mod_name + lang_code + translate_fragment(" is not a string.{/color}")
+@@ -743 +745 @@
+-            return __("{color=#ff8b1f}Display mode in ") + mod_name + lang_code + _(" is not a string.{/color}")
++            return __("{color=#ff8b1f}Display mode in ") + mod_name + lang_code + translate_fragment(" is not a string.{/color}")
+@@ -745 +747 @@
+-            return __("{color=#ff8b1f}Display mode in ") + mod_name + lang_code + _(" is not valid. Valid options are 'both', 'icon' and 'name', not ") + var_dict['display_mode'] + __(".{/color}")
++            return __("{color=#ff8b1f}Display mode in ") + mod_name + lang_code + translate_fragment(" is not valid. Valid options are 'both', 'icon' and 'name', not ") + var_dict['display_mode'] + __(".{/color}")
+@@ -747 +749 @@
+-            return __("{color=#ff8b1f}Mod's version in ") + mod_name + lang_code + _(" is not a string.{/color}")
++            return __("{color=#ff8b1f}Mod's version in ") + mod_name + lang_code + translate_fragment(" is not a string.{/color}")
+@@ -749 +751 @@
+-            return __("{color=#ff8b1f}Mod's authors in ") + mod_name + lang_code + _(" is not a string or list.{/color}")
++            return __("{color=#ff8b1f}Mod's authors in ") + mod_name + lang_code + translate_fragment(" is not a string or list.{/color}")
+@@ -751 +753 @@
+-            return __("{color=#ff8b1f}Author ") + var_dict['author_number'] + __(" in ") + mod_name + lang_code + _(" is not a string.{/color}")
++            return __("{color=#ff8b1f}Author ") + var_dict['author_number'] + __(" in ") + mod_name + lang_code + translate_fragment(" is not a string.{/color}")
+@@ -757 +759 @@
+-            return __("{color=#ff8b1f}Mod's description in ") + mod_name + lang_code + _(" is not a string.{/color}")
++            return __("{color=#ff8b1f}Mod's description in ") + mod_name + lang_code + translate_fragment(" is not a string.{/color}")
+@@ -759 +761 @@
+-            return __("{color=#ff8b1f}Mod's mobile description in ") + mod_name + lang_code + _(" is not a string.{/color}")
++            return __("{color=#ff8b1f}Mod's mobile description in ") + mod_name + lang_code + translate_fragment(" is not a string.{/color}")
+@@ -761 +763 @@
+-            return __("{color=#ff8b1f}Mod's screenshot displayables in ") + mod_name + lang_code + _(" is not a list.{/color}")
++            return __("{color=#ff8b1f}Mod's screenshot displayables in ") + mod_name + lang_code + translate_fragment(" is not a list.{/color}")
+@@ -763,3 +765,3 @@
+-            return __("{color=#ff8b1f}Screenshot Displayable ") + var_dict['screenshot_number'] + __(" in ") + mod_name + lang_code + _(" is not a string.{/color}")
+-        elif error_code == ModError.Icon_Displayable_Not_String:
+-            return __("{color=#ff8b1f}Mod's icon displayable in ") + mod_name + lang_code + _(" is not a string.{/color}")
++            return __("{color=#ff8b1f}Screenshot Displayable ") + var_dict['screenshot_number'] + __(" in ") + mod_name + lang_code + translate_fragment(" is not a string.{/color}")
++        elif error_code == ModError.Icon_Displayable_Not_String:
++            return __("{color=#ff8b1f}Mod's icon displayable in ") + mod_name + lang_code + translate_fragment(" is not a string.{/color}")
+@@ -767 +769 @@
+-            return __("{color=#ff8b1f}Mod's thumbnail displayable in ") + mod_name + lang_code + _(" is not a string.{/color}")
++            return __("{color=#ff8b1f}Mod's thumbnail displayable in ") + mod_name + lang_code + translate_fragment(" is not a string.{/color}")
+@@ -777 +779 @@
+-            return __("{color=#ff8b1f}") + name_of_file + __(" image for mod in ") + mod_name + lang_code + _(" has an incompatible file extension. {a=https://www.renpy.org/doc/html/displayables.html#images}Only use images that Ren'Py supports!{/a}{/color}")
++            return __("{color=#ff8b1f}") + name_of_file + __(" image for mod in ") + mod_name + lang_code + translate_fragment(" has an incompatible file extension. {a=https://www.renpy.org/doc/html/displayables.html#images}Only use images that Ren'Py supports!{/a}{/color}")

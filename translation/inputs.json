@@ -1,0 +1,180 @@
+{
+  "steamApp": 5333400,
+  "steamBuild": 26499342,
+  "gameVersion": "2026-11-6-1",
+  "locales": {
+    "zh": [
+      "zh",
+      "中文（简体）"
+    ],
+    "ru": [
+      "ru",
+      "Русский"
+    ],
+    "pt-BR": [
+      "pt_BR",
+      "português (Brasil)"
+    ],
+    "ja": [
+      "ja",
+      "日本語"
+    ],
+    "de": [
+      "de",
+      "Deutsch"
+    ],
+    "ko": [
+      "ko",
+      "한국어"
+    ],
+    "fr": [
+      "fr",
+      "français"
+    ],
+    "tr": [
+      "tr",
+      "Türkçe"
+    ],
+    "pl": [
+      "pl",
+      "polski"
+    ],
+    "zh-TW": [
+      "zh_TW",
+      "中文（繁體）"
+    ],
+    "it": [
+      "it",
+      "italiano"
+    ],
+    "th": [
+      "th",
+      "ไทย"
+    ],
+    "vi": [
+      "vi",
+      "Tiếng Việt"
+    ],
+    "id": [
+      "id",
+      "Bahasa Indonesia"
+    ],
+    "uk": [
+      "uk",
+      "українська"
+    ],
+    "ar": [
+      "ar",
+      "العربية"
+    ],
+    "cs": [
+      "cs",
+      "čeština"
+    ],
+    "hu": [
+      "hu",
+      "magyar"
+    ],
+    "nl": [
+      "nl",
+      "Nederlands"
+    ],
+    "fa": [
+      "fa",
+      "فارسی"
+    ],
+    "ro": [
+      "ro",
+      "română"
+    ],
+    "hi": [
+      "hi",
+      "हिन्दी"
+    ],
+    "fil": [
+      "fil",
+      "Filipino"
+    ],
+    "el": [
+      "el",
+      "ελληνικά"
+    ],
+    "bg": [
+      "bg",
+      "български"
+    ],
+    "sr": [
+      "sr",
+      "српски"
+    ],
+    "sw": [
+      "sw",
+      "Kiswahili"
+    ],
+    "he": [
+      "he",
+      "עברית"
+    ]
+  },
+  "guards": {
+    "game/script_version.txt": "ad6385d7c8dae62179e1aac8d088bacaf48abe74480d6f55106c6c705c5ee067",
+    "game/script.rpy": "d39fe215fe7be037429e9df98bfa796eb69e40e408e7afdb1e407fdc1cae96c3",
+    "game/gui.rpy": "378a5ed84cf42f536989eddbe2a5b19f0e11b89f0ff4634c54bf889a22594137"
+  },
+  "patches": {
+    "game/screens.rpy": {
+      "file": "patches/screens.patch",
+      "originalSha256": "39e74785bca1cb1ab15d9d1bc261e892670fcf429e12174f7a2f34898396f703"
+    },
+    "game/00src/mod_menu.rpy": {
+      "file": "patches/mod_menu.patch",
+      "originalSha256": "7bfafaecffb2d7f7397eed34d2da3300717be2c11b3f0f017fca0a427fe05e29"
+    },
+    "game/00src/translation.rpy": {
+      "file": "patches/translation.patch",
+      "originalSha256": "9188068b98299968a57bda1d78c6ec4d1743cda03e94959086ca1ed66400c7fb"
+    }
+  },
+  "fonts": {
+    "NotoSans-Regular.ttf": {
+      "url": "https://raw.githubusercontent.com/notofonts/noto-fonts/ffebf8c1ee449e544955a7e813c54f9b73848eac/hinted/ttf/NotoSans/NotoSans-Regular.ttf",
+      "sha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5"
+    },
+    "NotoSansArabic-Regular.ttf": {
+      "url": "https://raw.githubusercontent.com/notofonts/noto-fonts/ffebf8c1ee449e544955a7e813c54f9b73848eac/hinted/ttf/NotoSansArabic/NotoSansArabic-Regular.ttf",
+      "sha256": "ceea25b464a656dc3b26849bab9356740401af62aedf1bfa8b7f0d9b75925b1b"
+    },
+    "NotoSansCJKkr-Regular.otf": {
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/Korean/NotoSansCJKkr-Regular.otf",
+      "sha256": "6bcb2a0703aa137e874fc2dffa85f6c21ba9a67fa329e81b8c801663af7e992a"
+    },
+    "NotoSansCJKtc-Regular.otf": {
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/TraditionalChinese/NotoSansCJKtc-Regular.otf",
+      "sha256": "dce08bd4fd91aa8aa76ed8fea4b694c2dfb8550f67871e326843212ddbeb88b4"
+    },
+    "NotoSansDevanagari-Regular.ttf": {
+      "url": "https://raw.githubusercontent.com/notofonts/noto-fonts/ffebf8c1ee449e544955a7e813c54f9b73848eac/hinted/ttf/NotoSansDevanagari/NotoSansDevanagari-Regular.ttf",
+      "sha256": "385e78e6359a9d88a0f243d53b1209d7548361ba2194e2b9ec779bcaa7e8949d"
+    },
+    "NotoSansHebrew-Regular.ttf": {
+      "url": "https://raw.githubusercontent.com/notofonts/noto-fonts/ffebf8c1ee449e544955a7e813c54f9b73848eac/hinted/ttf/NotoSansHebrew/NotoSansHebrew-Regular.ttf",
+      "sha256": "a7fa16fffb27bedb060a0866267c29e9859aeb9c21cc33f5b3aaf6eb062eca85"
+    },
+    "NotoSansSymbols2-Regular.ttf": {
+      "url": "https://raw.githubusercontent.com/notofonts/noto-fonts/ffebf8c1ee449e544955a7e813c54f9b73848eac/hinted/ttf/NotoSansSymbols2/NotoSansSymbols2-Regular.ttf",
+      "sha256": "630846d528dbe4c4981370a4d0a9475a1fd1491a129bb411f8e157cdb5de13c6"
+    },
+    "OFL-Noto.txt": {
+      "url": "https://raw.githubusercontent.com/notofonts/noto-fonts/ffebf8c1ee449e544955a7e813c54f9b73848eac/LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb"
+    },
+    "OFL-NotoCJK.txt": {
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    "NotoSansCJKsc-Regular.otf": {
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+    }
+  }
+}
