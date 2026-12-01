@@ -90,7 +90,7 @@ def windows(work, config, candidate):
     obj = work / "InstallerResources.o"
     major, minor, patch = VERSION.split(".")
     run("x86_64-w64-mingw32-windres", f"-DVERSION_MAJOR={major}", f"-DVERSION_MINOR={minor}",
-        f"-DVERSION_PATCH={patch}", f'-DVERSION_TEXT="{VERSION}"',
+        f"-DVERSION_PATCH={patch}",
         "Installer.rc", "-O", "coff", "-o", obj, cwd=SOURCE / "windows")
     run("x86_64-w64-mingw32-gcc", "-std=c11", "-O2", "-Wall", "-Wextra", "-Werror", "-municode", "-mwindows",
         SOURCE / "windows/Installer.c", obj, "-o", platform / (NAME + ".exe"),
@@ -116,7 +116,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--steam-demo", type=Path, help="clean Steam demo folder containing game/")
     parser.add_argument("--output", type=Path, default=DIST, help="new destination directory")
-    parser.add_argument("--release", action="store_true", help="embed the clean checkout revision")
+    parser.add_argument("--release", action="store_true", help="record the clean checkout revision in the build receipt")
     args = parser.parse_args()
     if args.release and not args.steam_demo:
         parser.error("--release requires --steam-demo")
@@ -142,14 +142,7 @@ def main():
         deliver = work / "deliver"
         deliver.mkdir()
         checksums = {}
-        for platform, archive in zip(("windows", "macos"), archives):
-            if revision:
-                with ZipFile(archive, "a", compression=ZIP_DEFLATED) as zipped:
-                    zipped.writestr("vnrevival-release.json", json.dumps({
-                        "schemaVersion": 1, "gameSlug": "volcaldera-ashfall",
-                        "platform": platform, "version": VERSION, "repositoryUrl": REPOSITORY_URL,
-                        "sourceCommit": revision, "sourceTreeClean": True,
-                    }, indent=2) + "\n")
+        for archive in archives:
             size = archive.stat().st_size
             assert size < 100_000_000, (archive.name, size)
             with ZipFile(archive) as zipped:
@@ -164,7 +157,7 @@ def main():
             "steamBuild": config["steamBuild"], "locales": config["localeCount"],
             "baseRevision": "f873861f909895e92f0b49091b374b8ac2900e54",
             "candidateManifest": digest(candidate / "candidate.json"), "sourceCommit": revision,
-            "artifacts": checksums,
+            "version": VERSION, "artifacts": checksums,
         }, indent=2) + "\n")
         deliver.rename(output)
     print(output)

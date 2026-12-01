@@ -27,7 +27,7 @@ the build.
 
 The output is `dist/installer-1.0.1`. Use `--output PATH` to build into a
 different new directory. Add `--release` to record the source revision from a
-clean canonical Git checkout in both ZIPs. The macOS app has an ad hoc signature. Apple
+clean canonical Git checkout in `build-receipt.json`. The macOS app has an ad hoc signature. Apple
 notarization and Windows Authenticode signing are absent.
 
 The adapters verify the demo build, preserve the three original scripts and
