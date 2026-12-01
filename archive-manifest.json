@@ -1,0 +1,1195 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "release": {
+    "tag": "v1.0.0",
+    "sourceRevision": "9fe4d08f501dce6f504d5f71c2d3bd5eca81bc94",
+    "sourceRevisionPurpose": "Verified rebuild reference. The original packages predate this source commit.",
+    "steamApp": 5333400,
+    "steamBuild": 26499342,
+    "locales": 28,
+    "candidateManifestSha256": "c050990089069e04cd0336e1857b1aad81fca326b36e937d6676655e3ef526ee",
+    "assets": {
+      "Volcaldera-Ashfall-Installer-Windows-1.0.0.zip": {
+        "sha256": "8d5cd9d529134f1adb25cd1d449ef00ee1c1c1978b303bd5707da5a0eb4b90df",
+        "bytes": 44241922
+      },
+      "Volcaldera-Ashfall-Installer-macOS-1.0.0.zip": {
+        "sha256": "c60f96a0a44a69feb40699c9ae61f9fde04f08c296ba3af04c4f7e578be142e4",
+        "bytes": 44430754
+      }
+    },
+    "checksumsAssetSha256": "016c0de120fb90b74d6de3dfdfad99374cd48afe8884fee02d4537eecced1938"
+  },
+  "restoreVerification": {
+    "sourceFilesCompared": 75,
+    "installerPayloadFilesComparedPerPlatform": 63,
+    "installerConfigurationsMatch": true,
+    "releaseAssetsDownloadedAndVerified": true,
+    "gameRunDuringArchiveVerification": false
+  },
+  "originalInstallerVerification": {
+    "macos": {
+      "architecture": "arm64 native runtime, universal arm64/x86_64 app",
+      "installation": "pass",
+      "rollback_repeat_interruption_restore": "pass"
+    },
+    "windows": {
+      "architecture": "Windows 11 ARM64 with x86-64 game emulation",
+      "installation": "pass",
+      "rollback_repeat_interruption_restore": "pass",
+      "readonly_target_files": "pass"
+    }
+  },
+  "originalRussianEditorialReceipt": {
+    "status": "accepted-editorial",
+    "cycleManifestSha256": "9d99c6cb9d59bdcf5ace635f36aca7dbb8ac49b2b412fc213f92bd4e726599f1",
+    "independentSha256": "258237b27c3cd596c43cebf903ea6fa82015c938157466f52bb03bdfc533e91c"
+  },
+  "hostedScreenshots": [
+    {
+      "locale": "ar",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-1-0569157133ad7d2b802f01fa8f42265148012d5fb4838b60760fa6c490624d81-bc0b135ef117c3cde76c1507a28f09eae0932d9f69353a97c33d0d91ee6467df-4db10b7e-5106-44b8-8adb-28f04f0e593a.webp",
+      "sha256": "bc0b135ef117c3cde76c1507a28f09eae0932d9f69353a97c33d0d91ee6467df",
+      "originalSha256": "0569157133ad7d2b802f01fa8f42265148012d5fb4838b60760fa6c490624d81",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ar",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-2-2d949ffe2f2755d04b8610f98fb52c4154463cd7548efab4aae74cf843e91690-2e590f31f21467afddd2bd5ae85402decf9d46ff61a0528abeac7673971295b3-6806faf3-d2dd-4f70-8007-a0548c8ceead.webp",
+      "sha256": "2e590f31f21467afddd2bd5ae85402decf9d46ff61a0528abeac7673971295b3",
+      "originalSha256": "2d949ffe2f2755d04b8610f98fb52c4154463cd7548efab4aae74cf843e91690",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ar",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-3-c49344fe9d22c1e50d425678627cc7e9cb280b5116a827f2e4c84b4d316f2d1a-e518d29b3c664c2f35f346895168f6121117e35f755ccaa365a1cdd3faa94a3f-09a1018c-a915-4ff6-9abf-23e88bf0809e.webp",
+      "sha256": "e518d29b3c664c2f35f346895168f6121117e35f755ccaa365a1cdd3faa94a3f",
+      "originalSha256": "c49344fe9d22c1e50d425678627cc7e9cb280b5116a827f2e4c84b4d316f2d1a",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ar",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-4-f32296e01b258fe99f8fd6cfd5d4110bfc1e7725f5608138d627dac058f198be-1acc67bc95e8f54c31cd7428b3bfae821762479a32ae26d9f1dfedb16c5024c0-bc14f51f-5340-4218-b2d6-71937cb7ccdb.webp",
+      "sha256": "1acc67bc95e8f54c31cd7428b3bfae821762479a32ae26d9f1dfedb16c5024c0",
+      "originalSha256": "f32296e01b258fe99f8fd6cfd5d4110bfc1e7725f5608138d627dac058f198be",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ar",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-5-1cbfb5fd6cc88e0caa319016a9b9d8aa4e98ba2eec5782eca2a6c8ed773512a4-1f9bb99c93755d96451920dfaa9ae253f7194d557753cda029299872bb9124ea-9a865b17-ec2d-46f1-bc9b-8c0c8dec8d6d.webp",
+      "sha256": "1f9bb99c93755d96451920dfaa9ae253f7194d557753cda029299872bb9124ea",
+      "originalSha256": "1cbfb5fd6cc88e0caa319016a9b9d8aa4e98ba2eec5782eca2a6c8ed773512a4",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ar",
+      "slot": 6,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-6-dda973a6f126c1d53516a31593d0410404fb76309f5392644cff43483b9b6b4d-8984b9e165fe58eed52008b8322db0caa47fea797b40bf566debffee99aa35c6-d9c16666-a632-493e-bb5f-ed979df09481.webp",
+      "sha256": "8984b9e165fe58eed52008b8322db0caa47fea797b40bf566debffee99aa35c6",
+      "originalSha256": "dda973a6f126c1d53516a31593d0410404fb76309f5392644cff43483b9b6b4d",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "bg",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-bg-1-e7eb0c8c395e24e4b3df88d81dd623500b1ea787d6b59cb257232beffbbc0568-1f00345910075a7b65bf00768cd1373a6cecc4b76b0c2ea387cad41c7754f30c-969b20b6-8a65-400d-8851-48145e7e3624.webp",
+      "sha256": "1f00345910075a7b65bf00768cd1373a6cecc4b76b0c2ea387cad41c7754f30c",
+      "originalSha256": "e7eb0c8c395e24e4b3df88d81dd623500b1ea787d6b59cb257232beffbbc0568",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "bg",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-bg-2-0a3f7dd14951dc3b6afc444a26a120d6789c3a1d3379c5c75cc20dde434da01f-99c0df93efee75976f26dad0075aa6e9bde179c593ca2b340a09fa0c6cdf482b-b6da9f35-ee67-4545-af30-6eb68481746d.webp",
+      "sha256": "99c0df93efee75976f26dad0075aa6e9bde179c593ca2b340a09fa0c6cdf482b",
+      "originalSha256": "0a3f7dd14951dc3b6afc444a26a120d6789c3a1d3379c5c75cc20dde434da01f",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "bg",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-bg-3-973b135af7c0171f4d112b7903d0aaae0badf7f90d2b2f965a09ab51f25da36a-e5b98d1d7feef5a1c4faaecfb36252d6c6b020ab54066d383dc2738b5397938c-4f462c79-110a-4c66-8204-d14ac7b767c9.webp",
+      "sha256": "e5b98d1d7feef5a1c4faaecfb36252d6c6b020ab54066d383dc2738b5397938c",
+      "originalSha256": "973b135af7c0171f4d112b7903d0aaae0badf7f90d2b2f965a09ab51f25da36a",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "bg",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-bg-4-72f08e5b8ec0b7ddfe4e51e680f2e6d63d196faed57f235af29a0fc40f861181-00fe1a3af523537560c69460ee8c2f9d135ae4de8223d0e79b4d67d4cdfe5c99-23dae7e7-a198-4ffc-b5a3-43e99c2a54d6.webp",
+      "sha256": "00fe1a3af523537560c69460ee8c2f9d135ae4de8223d0e79b4d67d4cdfe5c99",
+      "originalSha256": "72f08e5b8ec0b7ddfe4e51e680f2e6d63d196faed57f235af29a0fc40f861181",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "bg",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-bg-5-92b783a2f470d8b84e6c9cdcc9620005d88b0d602e3c4cebc2005231f436b6cb-a4db2b6444b593606a94be32640ba596df3f5908c97720599a88d3a7d7bfc9fe-ea929db0-a2d9-48d5-90e2-facb9608b9cd.webp",
+      "sha256": "a4db2b6444b593606a94be32640ba596df3f5908c97720599a88d3a7d7bfc9fe",
+      "originalSha256": "92b783a2f470d8b84e6c9cdcc9620005d88b0d602e3c4cebc2005231f436b6cb",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "cs",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-cs-1-14b4cecfb154c282dc652f575f280a91726b36b35c768470926728df2ef84825-0b0a991bcdd4bad4c8622bb82d7ce910d8372d5324a733002a6c953ff7c40d7a-1c56949e-a906-4902-b0f7-c9a689deb930.webp",
+      "sha256": "0b0a991bcdd4bad4c8622bb82d7ce910d8372d5324a733002a6c953ff7c40d7a",
+      "originalSha256": "14b4cecfb154c282dc652f575f280a91726b36b35c768470926728df2ef84825",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "cs",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-cs-2-517dc1d760c15de0b1745cf15d651bdf553dfb66446bc4e7f9043f08c3c25898-049edcd2318b26d95693505ba616fe9c5c90f1a993ff3c002042951c9735a59c-f062703e-b82c-4624-bb73-553cdcd090d3.webp",
+      "sha256": "049edcd2318b26d95693505ba616fe9c5c90f1a993ff3c002042951c9735a59c",
+      "originalSha256": "517dc1d760c15de0b1745cf15d651bdf553dfb66446bc4e7f9043f08c3c25898",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "cs",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-cs-3-42dce0538a8b5c8e3b592c6fdaee2d84bb18aaf20e4bd530845a7da4b2eb5cfc-dadb3d057c5d19ea8ac08bb55ef327a94d95b7c41856d70d41ac6b86a179800c-dd10bdfe-9597-4240-8ba0-a1eb92fe3bb8.webp",
+      "sha256": "dadb3d057c5d19ea8ac08bb55ef327a94d95b7c41856d70d41ac6b86a179800c",
+      "originalSha256": "42dce0538a8b5c8e3b592c6fdaee2d84bb18aaf20e4bd530845a7da4b2eb5cfc",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "cs",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-cs-4-4b9e5de3ba4587be4d2b8b3244f32d95cf0c636c79b52a464131939e338276c0-ca573c493cec03222bcdb9ef474f026956f2560cf3e043c490692a20f224397a-91cb0dc7-478a-45f7-9fab-c648a2612147.webp",
+      "sha256": "ca573c493cec03222bcdb9ef474f026956f2560cf3e043c490692a20f224397a",
+      "originalSha256": "4b9e5de3ba4587be4d2b8b3244f32d95cf0c636c79b52a464131939e338276c0",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "cs",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-cs-5-17e8a592f070941ffa5f90a130def53f5b4e8e5d02022ec7f74bd30296d15f02-5db7822e4ab61c45881e0c4a56c93f3ffd8314b0cd3b62470659c8b6ccf58d0e-67a9c19d-c5d5-4def-9add-55346c4dceb8.webp",
+      "sha256": "5db7822e4ab61c45881e0c4a56c93f3ffd8314b0cd3b62470659c8b6ccf58d0e",
+      "originalSha256": "17e8a592f070941ffa5f90a130def53f5b4e8e5d02022ec7f74bd30296d15f02",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "de",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-de-1-39796201b4e33956228dbc2d66d2c48cd18da53db395160141f6e01ee8300019-068110d0f1e79563559368112e48d052129c8906a6f57e2a29985355c2d1e26d-ae214dff-8a16-4c50-9e14-21c4d62d81c3.webp",
+      "sha256": "068110d0f1e79563559368112e48d052129c8906a6f57e2a29985355c2d1e26d",
+      "originalSha256": "39796201b4e33956228dbc2d66d2c48cd18da53db395160141f6e01ee8300019",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "de",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-de-2-df67b160eeba3aa6b8dd31b855833d0a6fbbfa02a6ef4625faec05d22343e0b0-db9eac9e4744488349fca3592ef4b92627764bc1342053aa2eb904b8982dd1bc-5058f712-71b6-4969-88aa-a36547a09fbc.webp",
+      "sha256": "db9eac9e4744488349fca3592ef4b92627764bc1342053aa2eb904b8982dd1bc",
+      "originalSha256": "df67b160eeba3aa6b8dd31b855833d0a6fbbfa02a6ef4625faec05d22343e0b0",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "de",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-de-3-febd0d66368dbc72c7830c342cd01df8490c47c1646c500db46b367f0e8b9165-889fbb18dbbae13ca4c8f64cbaf5a31ffa1ba1960d46554a54089b3d77051d4a-1f78d4a5-543d-4749-9d0a-b19785b59304.webp",
+      "sha256": "889fbb18dbbae13ca4c8f64cbaf5a31ffa1ba1960d46554a54089b3d77051d4a",
+      "originalSha256": "febd0d66368dbc72c7830c342cd01df8490c47c1646c500db46b367f0e8b9165",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "de",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-de-4-6609dee625844fe9370f08cffae0fa8e3e978574b16ac73a6d7558172c982e96-0ccf8565e8e317343101e423ce0f934a15026e3282927f5660136b742ead94b3-9cebdc3d-7523-493f-934a-3c6553e79fc7.webp",
+      "sha256": "0ccf8565e8e317343101e423ce0f934a15026e3282927f5660136b742ead94b3",
+      "originalSha256": "6609dee625844fe9370f08cffae0fa8e3e978574b16ac73a6d7558172c982e96",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "de",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-de-5-bcbd01b1c8a0c459491b518c010d388ce3253f0fe492626b1ae78531354576e4-0e0cbd17410a4fa03d1c452e4b123dfcaae5bb46911a65a48be79ae8a83946f7-0df8a03b-fbfb-4bc8-a6d2-b73da2177dd8.webp",
+      "sha256": "0e0cbd17410a4fa03d1c452e4b123dfcaae5bb46911a65a48be79ae8a83946f7",
+      "originalSha256": "bcbd01b1c8a0c459491b518c010d388ce3253f0fe492626b1ae78531354576e4",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "el",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-el-1-0ecdc7539c601dbb79fb60fb198403956bf2bbe66d47495d7a7ba421f01fa80c-27782fda2d0ee1a8f938915e7633012f886f3753446b2af6224f9ec9ffd7b4ab-c12e21be-27c5-49db-b1db-4d969e144fcc.webp",
+      "sha256": "27782fda2d0ee1a8f938915e7633012f886f3753446b2af6224f9ec9ffd7b4ab",
+      "originalSha256": "0ecdc7539c601dbb79fb60fb198403956bf2bbe66d47495d7a7ba421f01fa80c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "el",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-el-2-2006f74564e36d74eb19e8024acf6b691405f0c33a0687c2707831f822d38b24-0062eefa49a7b887ef689ae8212f46f0fb8d59859141a7822b539f59afac5d83-e03c5be0-4b80-4fe9-9c06-17381a282b96.webp",
+      "sha256": "0062eefa49a7b887ef689ae8212f46f0fb8d59859141a7822b539f59afac5d83",
+      "originalSha256": "2006f74564e36d74eb19e8024acf6b691405f0c33a0687c2707831f822d38b24",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "el",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-el-3-48e3fa2a0d9089e0fd337b3d9ccbe38758a5add51cd7a21585f70b0aa2c623ef-d20324fc25d37dec61d07eb6437a0cd1ed2210ed82b99a4cdfe387fe8ea95379-9ca425e1-d371-423f-b551-27234437966e.webp",
+      "sha256": "d20324fc25d37dec61d07eb6437a0cd1ed2210ed82b99a4cdfe387fe8ea95379",
+      "originalSha256": "48e3fa2a0d9089e0fd337b3d9ccbe38758a5add51cd7a21585f70b0aa2c623ef",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "el",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-el-4-6b713046ecc2f65b301d8e5b2719b2e59c6eacedb54440004f92cd281cbe6856-3238be482eee43e7e146222b34b614f8bcb6dc508601f66c00e5cf7410169867-43515c2e-1532-4c4f-abb6-d5849af8f3aa.webp",
+      "sha256": "3238be482eee43e7e146222b34b614f8bcb6dc508601f66c00e5cf7410169867",
+      "originalSha256": "6b713046ecc2f65b301d8e5b2719b2e59c6eacedb54440004f92cd281cbe6856",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "el",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-el-5-04c47e999562d5f0cf82d8998fca606ec59ddf4d01014a2d5f6bab14316ea328-ee55ce818ea621becdb00e574985c0a5f0038c596868c2567b7d7b998e1666a8-c280644f-c63c-478c-b4d0-7a18881f8005.webp",
+      "sha256": "ee55ce818ea621becdb00e574985c0a5f0038c596868c2567b7d7b998e1666a8",
+      "originalSha256": "04c47e999562d5f0cf82d8998fca606ec59ddf4d01014a2d5f6bab14316ea328",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fa",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-1-3ba0219ee7558840536bea2f43ac4337594fe5feb9e88247e41c2b4e852efaf5-cf2c04ae1efed4f9c95c2a1b0d430436f18d65955918d63075168c3fb1fb0e70-49733919-5650-462e-a8ab-7c820c5e1088.webp",
+      "sha256": "cf2c04ae1efed4f9c95c2a1b0d430436f18d65955918d63075168c3fb1fb0e70",
+      "originalSha256": "3ba0219ee7558840536bea2f43ac4337594fe5feb9e88247e41c2b4e852efaf5",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fa",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-2-83dcc73e7a70a18229055c7cfaa31059f9e3e7b195459226d450de7148f5af6c-b28efebb027197235c7d0e479a6199fa601b54664f9e25311d891afc4246b306-aac748bb-1c95-4333-88c3-e8d00367c755.webp",
+      "sha256": "b28efebb027197235c7d0e479a6199fa601b54664f9e25311d891afc4246b306",
+      "originalSha256": "83dcc73e7a70a18229055c7cfaa31059f9e3e7b195459226d450de7148f5af6c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fa",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-3-09357a678cb853c5d5227a413a3f11d52c6cea0f27983bc3dec5a24bdf2dcbf0-7e6e3f4bad38fa6f50c21d808a7afe2fcadf0a8aba0b5816c4db35ccd0483e5b-f6ff0dfc-de7a-4cde-96ea-cdc53169b86c.webp",
+      "sha256": "7e6e3f4bad38fa6f50c21d808a7afe2fcadf0a8aba0b5816c4db35ccd0483e5b",
+      "originalSha256": "09357a678cb853c5d5227a413a3f11d52c6cea0f27983bc3dec5a24bdf2dcbf0",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fa",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-4-595d2508937dd2ccb6ee9fcf0b0f43b66e03d79c28e52199503acf1eb5b5b8d4-09fc3f2efb37297a3e6acf41d23b051e60e121b30a32a173392d9dc4a19fa8c2-abf0f021-fe15-41c3-a4e8-9546279e4436.webp",
+      "sha256": "09fc3f2efb37297a3e6acf41d23b051e60e121b30a32a173392d9dc4a19fa8c2",
+      "originalSha256": "595d2508937dd2ccb6ee9fcf0b0f43b66e03d79c28e52199503acf1eb5b5b8d4",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fa",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-5-152615259c1eb35f39db08ab9ef14ab25b3cfdbaf25013d451eeae8d359e79bd-c0b040124e95970de2e6f67374868d307a5ec1919c431902d72859ce2e86e368-d3b7a7e0-e624-45ae-8918-a2feb2ab38ab.webp",
+      "sha256": "c0b040124e95970de2e6f67374868d307a5ec1919c431902d72859ce2e86e368",
+      "originalSha256": "152615259c1eb35f39db08ab9ef14ab25b3cfdbaf25013d451eeae8d359e79bd",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fa",
+      "slot": 6,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-6-23aa2124ea1d6b0cf128d5ebfc2f701dfbc07ac85b2831ed840f5f6d71b6291f-2cfdb5dc79e0b7533630dd922bcb828d9c5be56153eb6f8a87510bd12134d432-f0335a6d-e5aa-4b44-8064-d39c3b2761a3.webp",
+      "sha256": "2cfdb5dc79e0b7533630dd922bcb828d9c5be56153eb6f8a87510bd12134d432",
+      "originalSha256": "23aa2124ea1d6b0cf128d5ebfc2f701dfbc07ac85b2831ed840f5f6d71b6291f",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fil",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fil-1-f894329a5fd1eca26d06841104542fa14dacba4a0fa043ad00b46894f5787993-0b316c39f70e59682663ce330cd825e79e7dcd7335698b01123a10e2265f1442-237beac0-9ab2-4c02-903a-468b57dee7c9.webp",
+      "sha256": "0b316c39f70e59682663ce330cd825e79e7dcd7335698b01123a10e2265f1442",
+      "originalSha256": "f894329a5fd1eca26d06841104542fa14dacba4a0fa043ad00b46894f5787993",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fil",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fil-2-585010c81ef251488fac67b59c03fcc544c69d0fcfc9ad4650133997f221ddc7-b91e71b1dde187ebdc905f5c7acecbe4557d37bcffc7b64a8ca7f3c2b3212df6-fc9f5373-7d4d-4627-a089-6ca50b3c5a8a.webp",
+      "sha256": "b91e71b1dde187ebdc905f5c7acecbe4557d37bcffc7b64a8ca7f3c2b3212df6",
+      "originalSha256": "585010c81ef251488fac67b59c03fcc544c69d0fcfc9ad4650133997f221ddc7",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fil",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fil-3-d7e8e27c786c2cefe735df67e5d3a4f01ba3ebf551b31ce0be96c80f47d142a9-49a1ba4960be772ec5879317530871a64aaef4784b0394074f943ca89e4155cc-981712a5-98db-4b6a-9f19-f206e31fbf18.webp",
+      "sha256": "49a1ba4960be772ec5879317530871a64aaef4784b0394074f943ca89e4155cc",
+      "originalSha256": "d7e8e27c786c2cefe735df67e5d3a4f01ba3ebf551b31ce0be96c80f47d142a9",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fil",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fil-4-7e313a07acab63727bf4f94b487c1f91c3a4ea45c925a5d75b05520d50415ead-4da7f26120f1d4ff67e89e551cd43a0fc202b9594b6a5e5798167a79a3a8c434-cf70be55-d605-4ba4-b868-bfbe85292232.webp",
+      "sha256": "4da7f26120f1d4ff67e89e551cd43a0fc202b9594b6a5e5798167a79a3a8c434",
+      "originalSha256": "7e313a07acab63727bf4f94b487c1f91c3a4ea45c925a5d75b05520d50415ead",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fil",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fil-5-7a44db2bf08a7edb737b53ed80b2696d506a6d47f4fbf6243305b10e2bcb82a0-1e7c2535e01828d3a4c300c6d731724fe6d21db9ed01daf5b3900e3bad96da08-256174a6-3dfa-4351-b7b4-f70b1cf6a3da.webp",
+      "sha256": "1e7c2535e01828d3a4c300c6d731724fe6d21db9ed01daf5b3900e3bad96da08",
+      "originalSha256": "7a44db2bf08a7edb737b53ed80b2696d506a6d47f4fbf6243305b10e2bcb82a0",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fr",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fr-1-b29905a550818fafeceb91a756ea51d5f8e4bd89516b204f168ec8669c8e0e7b-8cc813f6f2c932763d06810d2ea1d620fa832ad9258039328e20a2dc53c9c1ab-4b86774d-c9b9-43b2-9ec4-0874a1ced7b8.webp",
+      "sha256": "8cc813f6f2c932763d06810d2ea1d620fa832ad9258039328e20a2dc53c9c1ab",
+      "originalSha256": "b29905a550818fafeceb91a756ea51d5f8e4bd89516b204f168ec8669c8e0e7b",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fr",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fr-2-8798bc9b3fd148edbda02d0a818744e1de95a7997581b4c8c40371f8872e5e9c-aac7be994a551f84b84555fc4db602638c80cf28d45b0059fc0646692cec4ec0-f8cbdb60-fae8-4e81-82bb-675189b191b0.webp",
+      "sha256": "aac7be994a551f84b84555fc4db602638c80cf28d45b0059fc0646692cec4ec0",
+      "originalSha256": "8798bc9b3fd148edbda02d0a818744e1de95a7997581b4c8c40371f8872e5e9c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fr",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fr-3-5559bbe4ee709566f4c64c02a82b812896a8aebdb394d647d8ce3280b5c1b335-0637cf6551a6ef939c2ad972daec697db5f0ae4fd4f7fd65c2e05947e713cd70-1cebca8b-eb89-4907-ad93-5f83a7fa931e.webp",
+      "sha256": "0637cf6551a6ef939c2ad972daec697db5f0ae4fd4f7fd65c2e05947e713cd70",
+      "originalSha256": "5559bbe4ee709566f4c64c02a82b812896a8aebdb394d647d8ce3280b5c1b335",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fr",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fr-4-ceef48c1c5afdae8ba9d0ee1566b51f5247022e340ca2e28236022cddd7dd95c-d3be4a9e13b214d08cf99a99f36979462e6d9713084273a22a0fac3b803373fa-ec570a8f-08fa-4e66-ad82-92654d32e0e3.webp",
+      "sha256": "d3be4a9e13b214d08cf99a99f36979462e6d9713084273a22a0fac3b803373fa",
+      "originalSha256": "ceef48c1c5afdae8ba9d0ee1566b51f5247022e340ca2e28236022cddd7dd95c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "fr",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fr-5-d223630ca0c40d4f2dcbf016a1e6413a94eea0d25c787795903d23971588b249-02a1608ec800b2bdb348a39daf1c5b41d0849cb74d0554136136aace07b3226d-2ad2989c-c176-4bff-883c-94d9d9672063.webp",
+      "sha256": "02a1608ec800b2bdb348a39daf1c5b41d0849cb74d0554136136aace07b3226d",
+      "originalSha256": "d223630ca0c40d4f2dcbf016a1e6413a94eea0d25c787795903d23971588b249",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "he",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-1-927ab7cb2c964464b2037b3cf90cc7630eaac296aea824862f421209b3e31b7f-c9df0390fc4ed0e0847191600133ec95285f64f40e933ab8d3629e6e9ad351aa-0f7f5a97-5936-434f-beba-d65ecb1ffc44.webp",
+      "sha256": "c9df0390fc4ed0e0847191600133ec95285f64f40e933ab8d3629e6e9ad351aa",
+      "originalSha256": "927ab7cb2c964464b2037b3cf90cc7630eaac296aea824862f421209b3e31b7f",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "he",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-2-a6931e7f2aaff667b0a6001440c75d8d27782bcaabb6f9e62d9415ed3a144a8b-419f8fa4b2460935e600aa97c0c6db4abfd586928c79744213f9fd217a1cff90-28756c94-9084-4e82-9de7-f5887c19fbf0.webp",
+      "sha256": "419f8fa4b2460935e600aa97c0c6db4abfd586928c79744213f9fd217a1cff90",
+      "originalSha256": "a6931e7f2aaff667b0a6001440c75d8d27782bcaabb6f9e62d9415ed3a144a8b",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "he",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-3-b4a98a997a44738e397ee3b87d8dd8bb2a6866f6afb67082040181e791c4ed61-52c609e4d4397c23d449d5c4e8bacb60b19c51bf21d39f49a1e34a427e739283-fbcd37db-7d1d-42aa-b987-2a96efe26eac.webp",
+      "sha256": "52c609e4d4397c23d449d5c4e8bacb60b19c51bf21d39f49a1e34a427e739283",
+      "originalSha256": "b4a98a997a44738e397ee3b87d8dd8bb2a6866f6afb67082040181e791c4ed61",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "he",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-4-9bb2dc9f442d63581ad354ae0b4a3fc6df0a3c0e5d9cf6c4f49f4171b92422a3-0f7f1d0d9e4548581d83c8418b1bc49709097f5ad595a5518861807f2d16873a-fda0de34-d16f-4e3a-b413-f492f220987f.webp",
+      "sha256": "0f7f1d0d9e4548581d83c8418b1bc49709097f5ad595a5518861807f2d16873a",
+      "originalSha256": "9bb2dc9f442d63581ad354ae0b4a3fc6df0a3c0e5d9cf6c4f49f4171b92422a3",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "he",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-5-4e4a45a5e50f6eb7c018fbf1b5b3c11a68e3afce5bfac1c9596d6314ab492ccb-f90759831eb27630e22c6f09e028d15306e0e72bea47113a2bf57945fbecb307-545064ea-654f-407c-a33c-5b1401ca238d.webp",
+      "sha256": "f90759831eb27630e22c6f09e028d15306e0e72bea47113a2bf57945fbecb307",
+      "originalSha256": "4e4a45a5e50f6eb7c018fbf1b5b3c11a68e3afce5bfac1c9596d6314ab492ccb",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "he",
+      "slot": 6,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-6-c410cf96cf66e49baa3259212babc55f9719cd779bb5e0acc4bbdc82423f483f-85a1998b20eecbd7eee14fda83f53bb4c3ccb1589f0c48b29c57ef3b212842a8-8b859ba2-7a6f-4e07-b467-635808387a4d.webp",
+      "sha256": "85a1998b20eecbd7eee14fda83f53bb4c3ccb1589f0c48b29c57ef3b212842a8",
+      "originalSha256": "c410cf96cf66e49baa3259212babc55f9719cd779bb5e0acc4bbdc82423f483f",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "hi",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hi-1-9b6fd98738117909cf165c0b789bbcf9861a0952bd7926c2a8376eb9704cf59e-56582b9351588b0c36dfccdd70b2f3eb7d4f480a19b0dbe218c0b12a5a64031c-e142af51-25aa-4a27-b3a2-66bb3e25edb2.webp",
+      "sha256": "56582b9351588b0c36dfccdd70b2f3eb7d4f480a19b0dbe218c0b12a5a64031c",
+      "originalSha256": "9b6fd98738117909cf165c0b789bbcf9861a0952bd7926c2a8376eb9704cf59e",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "hi",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hi-2-2d4912219fdc5b3c97aab95c297450fc10e3db88aa5a7db1c603a4d9494a1906-ca5c66c224eec2e1827d3cf7296183f2c06d975aed11160105997341e6212b6c-0e81fd70-d3c7-48f8-a00c-3b2a97d26152.webp",
+      "sha256": "ca5c66c224eec2e1827d3cf7296183f2c06d975aed11160105997341e6212b6c",
+      "originalSha256": "2d4912219fdc5b3c97aab95c297450fc10e3db88aa5a7db1c603a4d9494a1906",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "hi",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hi-3-edba8dfcc86c88318690c2e6fe1afba1eb304487191e685f37642c861da6d5f9-572c0b360846dc436dc2cbbb247f755e24ad7736b4b2d94cd8bd94b0e45dfbbb-37d0335a-0f75-4b36-a028-08ad2b33b174.webp",
+      "sha256": "572c0b360846dc436dc2cbbb247f755e24ad7736b4b2d94cd8bd94b0e45dfbbb",
+      "originalSha256": "edba8dfcc86c88318690c2e6fe1afba1eb304487191e685f37642c861da6d5f9",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "hi",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hi-4-62af9f21df66f35d85909878e878238950db46ebe582fa3aa949b73a7bd90071-d44145c0030cefac510fa491b80a8e5233c21096044bb9fa6bb7132e6c0a5dc8-8f3716f6-d2d3-4e8d-bea6-023aa9e0c7e5.webp",
+      "sha256": "d44145c0030cefac510fa491b80a8e5233c21096044bb9fa6bb7132e6c0a5dc8",
+      "originalSha256": "62af9f21df66f35d85909878e878238950db46ebe582fa3aa949b73a7bd90071",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "hi",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hi-5-95c5c2bd2179b6f0963e5fcdfcd621b7930212df0277315c2b4d49d827a1095d-f58ad762beda68a67f85cece602fca555f4aa725c8e735241f2bcb43694af6d3-b2293be5-5fe0-449d-a39d-ef78d6c5f18d.webp",
+      "sha256": "f58ad762beda68a67f85cece602fca555f4aa725c8e735241f2bcb43694af6d3",
+      "originalSha256": "95c5c2bd2179b6f0963e5fcdfcd621b7930212df0277315c2b4d49d827a1095d",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "hu",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hu-1-8e241704b70dc2f117791dc3ae1de17ca1d04499924953ce2eac271b5c4f5ab6-97bf03593b079e142933a4f185017cbd4e6214f3748ba08c9004bab74ddc680f-994aaffd-c517-4756-bdc3-958fdc330edd.webp",
+      "sha256": "97bf03593b079e142933a4f185017cbd4e6214f3748ba08c9004bab74ddc680f",
+      "originalSha256": "8e241704b70dc2f117791dc3ae1de17ca1d04499924953ce2eac271b5c4f5ab6",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "hu",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hu-2-47dce8b20ef3758539900a7b51df197dea281c4dadedcc9a5f464b9282fbe81d-e186fd126d8e881589cdb04221739a70fc3ea0930724212494bc3e158eaac294-ce85b7fa-53f3-455f-84e0-43f2074072d2.webp",
+      "sha256": "e186fd126d8e881589cdb04221739a70fc3ea0930724212494bc3e158eaac294",
+      "originalSha256": "47dce8b20ef3758539900a7b51df197dea281c4dadedcc9a5f464b9282fbe81d",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "hu",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hu-3-bf088532ab27750602257aae644093a1adb3ce5c980370240b580788e86f2ebd-5e7e3b603b58efe4e6bee04b21174314ca21eef0b04b0cec166bcc03a943d454-e2237e84-d549-459a-83ed-fc338f38e82f.webp",
+      "sha256": "5e7e3b603b58efe4e6bee04b21174314ca21eef0b04b0cec166bcc03a943d454",
+      "originalSha256": "bf088532ab27750602257aae644093a1adb3ce5c980370240b580788e86f2ebd",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "hu",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hu-4-957f9783ddc50b8b3f05eb14c2e90db9be4430255cf810a7a7c99be275769216-5b2568c57bd5d3dba4814a2c5886014888740b87b1c391cdd15f79d5edc79b29-2657a21f-35c6-4a42-acd0-09922b1d0308.webp",
+      "sha256": "5b2568c57bd5d3dba4814a2c5886014888740b87b1c391cdd15f79d5edc79b29",
+      "originalSha256": "957f9783ddc50b8b3f05eb14c2e90db9be4430255cf810a7a7c99be275769216",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "hu",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hu-5-db3dfa7773150748b84d6e6088a89992a3761dd8900f47b58ab932aa7c9c622c-b570e576bc9dbeae6e198b00bd85152145e3282cdc3225b7615d17397f05d9b9-d1775491-2564-4c96-a4c2-810e05a1aa8c.webp",
+      "sha256": "b570e576bc9dbeae6e198b00bd85152145e3282cdc3225b7615d17397f05d9b9",
+      "originalSha256": "db3dfa7773150748b84d6e6088a89992a3761dd8900f47b58ab932aa7c9c622c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "id",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-id-1-f902cabc6d55c75e49399669b0e2457c480d9f9208b4812b320ad37858347607-f1876026ff69de67f21379a587636b9192f88d72f86171e3cfa027c979b96a68-3805dbc0-fdf9-49ee-b8f0-ac98a7394aa0.webp",
+      "sha256": "f1876026ff69de67f21379a587636b9192f88d72f86171e3cfa027c979b96a68",
+      "originalSha256": "f902cabc6d55c75e49399669b0e2457c480d9f9208b4812b320ad37858347607",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "id",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-id-2-25eb4b5ac064301d96cba5fd6a0a49bb747edc6c4e1ffdec8ac5cf0d69998477-9889c32f96fece4e2a332dfda5b01dab44e1cdca13e7badeeae3800baa7a0926-3d8422ad-58c3-4994-8524-23b89769327c.webp",
+      "sha256": "9889c32f96fece4e2a332dfda5b01dab44e1cdca13e7badeeae3800baa7a0926",
+      "originalSha256": "25eb4b5ac064301d96cba5fd6a0a49bb747edc6c4e1ffdec8ac5cf0d69998477",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "id",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-id-3-98271ef3e3bf0562a15e4dc44dd26d0892b59e7ab2aab1ff670692cd5810fff6-1bc8f1b9122787f6e50ac8eb9bedce2a5744318bcc340c340a5b48400cbcac3c-2103c478-cbff-49c4-a4c9-cd81d5cacc26.webp",
+      "sha256": "1bc8f1b9122787f6e50ac8eb9bedce2a5744318bcc340c340a5b48400cbcac3c",
+      "originalSha256": "98271ef3e3bf0562a15e4dc44dd26d0892b59e7ab2aab1ff670692cd5810fff6",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "id",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-id-4-0456cc79aecce99d8c9a1678641912c0adf5b3514519d0fb680fa48eddc7cdf9-8647209d4b68f1440389797cff5f9193f2054718cbe7dbc698085195799bed0a-9449f4cd-493b-46eb-b00f-b46d702d1e25.webp",
+      "sha256": "8647209d4b68f1440389797cff5f9193f2054718cbe7dbc698085195799bed0a",
+      "originalSha256": "0456cc79aecce99d8c9a1678641912c0adf5b3514519d0fb680fa48eddc7cdf9",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "id",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-id-5-8b061943ccedf87554360ed23cfb7d5283f15a16fd9f44ab2b8dae8aa8544945-6649d30c031ce38ace40d26032d8919b27cd7ceb8c4dc2b683a712b377de2216-a76189e0-d19d-4be8-9a75-52a0b6bc50b5.webp",
+      "sha256": "6649d30c031ce38ace40d26032d8919b27cd7ceb8c4dc2b683a712b377de2216",
+      "originalSha256": "8b061943ccedf87554360ed23cfb7d5283f15a16fd9f44ab2b8dae8aa8544945",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "it",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-it-1-d0492d0b002c3d79cd33d6a8bceb109357546abe704fe64b1b1a045154b40a1b-ba2f6f847071a81b775bf271e9e89ca251535292e832188167d13bbf68949884-501925c0-3c73-40f8-989d-6cf788fb13a9.webp",
+      "sha256": "ba2f6f847071a81b775bf271e9e89ca251535292e832188167d13bbf68949884",
+      "originalSha256": "d0492d0b002c3d79cd33d6a8bceb109357546abe704fe64b1b1a045154b40a1b",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "it",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-it-2-5a6f000c2cf2b8068d084e9f33352ccb0c7d59f66b8a41da238541cbd5eebd21-8079fdcb4a193902010a1b16e93cd251f1b55dd4d92294f33902eea15779ae7b-ee202586-ab2a-4a3b-a73a-6990b78c3a19.webp",
+      "sha256": "8079fdcb4a193902010a1b16e93cd251f1b55dd4d92294f33902eea15779ae7b",
+      "originalSha256": "5a6f000c2cf2b8068d084e9f33352ccb0c7d59f66b8a41da238541cbd5eebd21",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "it",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-it-3-91cf9a781b8fb5b9ce13015a46d5b99b06952f80722c6c23355d55f52059fc3c-6b85da621ffe8073012a3e306a25015f81038c261ba52ab0bec27734d21caec4-75550753-f4e9-4ca2-a663-371f6dcf8a3c.webp",
+      "sha256": "6b85da621ffe8073012a3e306a25015f81038c261ba52ab0bec27734d21caec4",
+      "originalSha256": "91cf9a781b8fb5b9ce13015a46d5b99b06952f80722c6c23355d55f52059fc3c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "it",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-it-4-14a4c8b89dad3ca35a03b70533a79065c1d964e7b16908afb2775408a7f1d3fb-deb963e83e659c7941032b1803096e77649636778b87717fb8d1cfe545d53275-766ff72f-cdaa-4425-8aad-0300dcfb568b.webp",
+      "sha256": "deb963e83e659c7941032b1803096e77649636778b87717fb8d1cfe545d53275",
+      "originalSha256": "14a4c8b89dad3ca35a03b70533a79065c1d964e7b16908afb2775408a7f1d3fb",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "it",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-it-5-e9b52d5547297edfc1edf7101204e0fa11557cea63f094a50f133afd17bbffcb-f75d30b294c50fd9f16e175e266b5df9e463f12663ed8a1711f5f7279d92ce44-1c9dfc8c-685c-495f-8fd5-a6bca44a94e3.webp",
+      "sha256": "f75d30b294c50fd9f16e175e266b5df9e463f12663ed8a1711f5f7279d92ce44",
+      "originalSha256": "e9b52d5547297edfc1edf7101204e0fa11557cea63f094a50f133afd17bbffcb",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ja",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ja-1-ab2dbf998d513e20df960e8ec338d687c0479fd1caaef86c584d50aeaca8af3d-cb75c076cbbf02c53a20a691867d1e2be48c069d08c33d9a4d0a5c3778b0e463-764ddf4d-dccf-45c9-8bca-cfad02e64eda.webp",
+      "sha256": "cb75c076cbbf02c53a20a691867d1e2be48c069d08c33d9a4d0a5c3778b0e463",
+      "originalSha256": "ab2dbf998d513e20df960e8ec338d687c0479fd1caaef86c584d50aeaca8af3d",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ja",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ja-2-e3b29d8d75c8e6748b8839434a0b89dc4a5cc5fee23811c42fa89e5a8e0c6cc6-716e325fbdb4f38686ee98f758f6297e60e605c118f86744b6d64cb23877b588-d7128369-ee71-48e3-9575-9f47a0632474.webp",
+      "sha256": "716e325fbdb4f38686ee98f758f6297e60e605c118f86744b6d64cb23877b588",
+      "originalSha256": "e3b29d8d75c8e6748b8839434a0b89dc4a5cc5fee23811c42fa89e5a8e0c6cc6",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ja",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ja-3-b543305eae31dbdef2085122808f1437b58324b304d9171a667ba268e53bf9e8-9ad21e7852040570fe532a5b83caeede62ae119371ed1020e403eb645614622f-427e465e-e3cc-4e5f-9d97-3190bf8a7a27.webp",
+      "sha256": "9ad21e7852040570fe532a5b83caeede62ae119371ed1020e403eb645614622f",
+      "originalSha256": "b543305eae31dbdef2085122808f1437b58324b304d9171a667ba268e53bf9e8",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ja",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ja-4-11904692d4ef3e65dfd108a0d107582ab554e5f00990ac7be3a5e90f59516ac8-b92c74a7b2fa92e1efc6f8c44f293c668f7b89682cfd2fec063320dbd3f4208c-065db9a3-2306-491e-a2c6-7a490be70381.webp",
+      "sha256": "b92c74a7b2fa92e1efc6f8c44f293c668f7b89682cfd2fec063320dbd3f4208c",
+      "originalSha256": "11904692d4ef3e65dfd108a0d107582ab554e5f00990ac7be3a5e90f59516ac8",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ja",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ja-5-b18fa42adcc81e09be7f5cf4b7dc08912397dfa306a08a4142099ed90224fc4e-242c851853b787f8b77152f1f6e25cfbec1ab429a49613dddde078173b87e8f9-9596ad0e-1f61-405d-8208-f1b008184fd4.webp",
+      "sha256": "242c851853b787f8b77152f1f6e25cfbec1ab429a49613dddde078173b87e8f9",
+      "originalSha256": "b18fa42adcc81e09be7f5cf4b7dc08912397dfa306a08a4142099ed90224fc4e",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ko",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ko-1-7c0ed4d6e6632b691bcd0c7c151df70786efec95379eb41c815817ba9816960b-f43bc992fdb357d0fb463715d440e3861b9a775314b19bb807f44a0003b5d858-5655672d-0aea-41a6-ac58-35e9018d4e14.webp",
+      "sha256": "f43bc992fdb357d0fb463715d440e3861b9a775314b19bb807f44a0003b5d858",
+      "originalSha256": "7c0ed4d6e6632b691bcd0c7c151df70786efec95379eb41c815817ba9816960b",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ko",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ko-2-ba1e78a48eb9c95d3200af8344bee1064acd82d00d8058a3e19bf0d5ac4d56a3-b70f11972332765a313fcc514d76fa4522906d08b3af4496080f53032501058f-be41c7ec-03bb-48f4-8887-ce4acab10022.webp",
+      "sha256": "b70f11972332765a313fcc514d76fa4522906d08b3af4496080f53032501058f",
+      "originalSha256": "ba1e78a48eb9c95d3200af8344bee1064acd82d00d8058a3e19bf0d5ac4d56a3",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ko",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ko-3-26501b15e21559786982146a417ceaac80e8f2563ad750fd5902c91623566d71-344eaaeed0bb925c37bd14fcadbb99404462ddcba8c800650056196102642abf-fd900576-f4ef-49e9-b051-00406338b11c.webp",
+      "sha256": "344eaaeed0bb925c37bd14fcadbb99404462ddcba8c800650056196102642abf",
+      "originalSha256": "26501b15e21559786982146a417ceaac80e8f2563ad750fd5902c91623566d71",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ko",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ko-4-5d9de80b02983a09e2d72ea0fd4522cfc2afdb785e51089bb68e87e6b660cbc4-d1bbfa25e20e6193de99f6fff5e1d975089e020d84d8316b1d490dfa5cae64a4-0c4d10a0-b371-4514-b59b-1077892032bc.webp",
+      "sha256": "d1bbfa25e20e6193de99f6fff5e1d975089e020d84d8316b1d490dfa5cae64a4",
+      "originalSha256": "5d9de80b02983a09e2d72ea0fd4522cfc2afdb785e51089bb68e87e6b660cbc4",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ko",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ko-5-559b8023221ad09b8c19d17a796dee33220cd9e95d4467a6f4984c5587cf4d4d-0f6149e89c89ca97c9959a23a3209e2df02e1519a372f50faadd7186643af49f-78884720-57dd-43d1-b84b-8ded4c908803.webp",
+      "sha256": "0f6149e89c89ca97c9959a23a3209e2df02e1519a372f50faadd7186643af49f",
+      "originalSha256": "559b8023221ad09b8c19d17a796dee33220cd9e95d4467a6f4984c5587cf4d4d",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "nl",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-nl-1-8b34b6cd555082c2f5ddf3dc253b2e6378c1a9c5a0193f3f8581ccad7fd14436-061123debebceac57fd99b1438eebf671c4086aa6b41547e7e788da1dea235ee-bb2c14af-9da5-4ac0-8366-937b34bb60cb.webp",
+      "sha256": "061123debebceac57fd99b1438eebf671c4086aa6b41547e7e788da1dea235ee",
+      "originalSha256": "8b34b6cd555082c2f5ddf3dc253b2e6378c1a9c5a0193f3f8581ccad7fd14436",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "nl",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-nl-2-19135d8309f728f2352af027aa8b855f1716d7f22c608ee748c28b0d9398ce1c-7d12a04f02e2a819a1261f0ccd4b9cd6eb531a06f237f23c1f803f00e08c8cf7-e25d7f0a-662a-4664-b35e-2e09dac9be91.webp",
+      "sha256": "7d12a04f02e2a819a1261f0ccd4b9cd6eb531a06f237f23c1f803f00e08c8cf7",
+      "originalSha256": "19135d8309f728f2352af027aa8b855f1716d7f22c608ee748c28b0d9398ce1c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "nl",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-nl-3-50d9324f890c83f96e5014e61f3fc6ee419b8b306ff45fb0544edd9c8ad83add-389148358f1edd2970e33d1c0989f98a3655a61a101d3974388b636a2875285f-eee093f9-3738-4ae0-a0cc-c8af53317159.webp",
+      "sha256": "389148358f1edd2970e33d1c0989f98a3655a61a101d3974388b636a2875285f",
+      "originalSha256": "50d9324f890c83f96e5014e61f3fc6ee419b8b306ff45fb0544edd9c8ad83add",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "nl",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-nl-4-6735c5174e65330dd2a476a5b0b3ebb5d4f1e232d6c11a6d6d349a8c551f91e8-d42a4675b569e063dd1789f812456ac40308a8e5b998a3236dca78e5194766c1-16b840d7-96b9-43b9-afe7-6ed02260a819.webp",
+      "sha256": "d42a4675b569e063dd1789f812456ac40308a8e5b998a3236dca78e5194766c1",
+      "originalSha256": "6735c5174e65330dd2a476a5b0b3ebb5d4f1e232d6c11a6d6d349a8c551f91e8",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "nl",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-nl-5-75c273f47ca17a3a79719fbf26885833ab99add04ae3a3e5499f5714948051a8-c287a6ccf9674b775004565cf10482bc4bb09b0c19f63ce0780a7e5666160d57-fa7aee46-6545-4257-8eb7-e033c9f57553.webp",
+      "sha256": "c287a6ccf9674b775004565cf10482bc4bb09b0c19f63ce0780a7e5666160d57",
+      "originalSha256": "75c273f47ca17a3a79719fbf26885833ab99add04ae3a3e5499f5714948051a8",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "pl",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-pl-1-89ab8f267c0f84c7434d1e03d43c814f286bd86ac305191db9c29d80045d5c93-ef44bf9ebd6d453cde7c8ca0143946d2aace35be846e672b566fd002ad2d8b36-98eab265-a674-46fb-b9ec-5871551dfaf0.webp",
+      "sha256": "ef44bf9ebd6d453cde7c8ca0143946d2aace35be846e672b566fd002ad2d8b36",
+      "originalSha256": "89ab8f267c0f84c7434d1e03d43c814f286bd86ac305191db9c29d80045d5c93",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "pl",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-pl-2-ad8e82c8dcf721c148dbb4f91149af1e394ca2e2110b339d9ec97a587c5d73f4-e1741dbab4ac936ef5757c7f4719cdbd531e0cfbde84bb97bfeed21adfc3e94a-530380f1-3c19-4ee9-ad35-65018b1b0361.webp",
+      "sha256": "e1741dbab4ac936ef5757c7f4719cdbd531e0cfbde84bb97bfeed21adfc3e94a",
+      "originalSha256": "ad8e82c8dcf721c148dbb4f91149af1e394ca2e2110b339d9ec97a587c5d73f4",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "pl",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-pl-3-657c6c6816e9e06f69dcc6a3362f154203360c7e0e38d6d5d2419ff9185ad7f8-189b6c1e6f1aee580fb838ed38274d981baa5f7f6bd2a40f87e6b418ffbfd6fe-64ffc77f-af5a-4eec-9579-19ab765e2422.webp",
+      "sha256": "189b6c1e6f1aee580fb838ed38274d981baa5f7f6bd2a40f87e6b418ffbfd6fe",
+      "originalSha256": "657c6c6816e9e06f69dcc6a3362f154203360c7e0e38d6d5d2419ff9185ad7f8",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "pl",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-pl-4-282fe7cd1f468a708854797d77f8a96a683408639f79574ae4df82997a6baed6-27f366dd31197abcda3eca7c9d137e42532ec6dd41cc17c3d78d9373ddc1d696-bd6f7a6d-4b68-4fbc-92c6-119ee41600c0.webp",
+      "sha256": "27f366dd31197abcda3eca7c9d137e42532ec6dd41cc17c3d78d9373ddc1d696",
+      "originalSha256": "282fe7cd1f468a708854797d77f8a96a683408639f79574ae4df82997a6baed6",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "pl",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-pl-5-80e354d561e7a3e90c0e25c12a988d947048c20ffc40460f4b82343dccd72e70-40e64f03a7b574ea7b144eb393838b394157e05799be02b5c01b4f058964dd15-5864baa4-d9d2-47ce-ab01-48234c2a5b9d.webp",
+      "sha256": "40e64f03a7b574ea7b144eb393838b394157e05799be02b5c01b4f058964dd15",
+      "originalSha256": "80e354d561e7a3e90c0e25c12a988d947048c20ffc40460f4b82343dccd72e70",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "pt-BR",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-pt-BR-1-c8720e2e86db5703f253cb3074d15cdf919b6d2fa73f0ea2c39016d72c3667a3-f27264d728323e712a887380bbb0d2a3c15717277a0b6181976e85e8a933affc-cbae4b44-378f-4eb2-812b-f6e8b04caa6a.webp",
+      "sha256": "f27264d728323e712a887380bbb0d2a3c15717277a0b6181976e85e8a933affc",
+      "originalSha256": "c8720e2e86db5703f253cb3074d15cdf919b6d2fa73f0ea2c39016d72c3667a3",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "pt-BR",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-pt-BR-2-5ae1a46d061c0b3b3b0dbf19a6686c36dda00cd1b3b85522cab6ccf4224dbdc6-d35d4901873e94be637b492208391a7a023458ede52ac201b0a9b6b7087e1e71-8d0a7ddf-b703-4267-94b6-f5e3b764525a.webp",
+      "sha256": "d35d4901873e94be637b492208391a7a023458ede52ac201b0a9b6b7087e1e71",
+      "originalSha256": "5ae1a46d061c0b3b3b0dbf19a6686c36dda00cd1b3b85522cab6ccf4224dbdc6",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "pt-BR",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-pt-BR-3-15de1647ce2c4c5c16e950acd497847fe59937687821eea08b87bec53938b4cb-1835a7215c5865ae9dc667f8dd56a3029bd6e7812dac43902c03f26267170ba7-988d3fde-8702-4fe4-9a8b-86bea84fc121.webp",
+      "sha256": "1835a7215c5865ae9dc667f8dd56a3029bd6e7812dac43902c03f26267170ba7",
+      "originalSha256": "15de1647ce2c4c5c16e950acd497847fe59937687821eea08b87bec53938b4cb",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "pt-BR",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-pt-BR-4-4c5ee94c58762fb1bf91ec45cd3e206f4f1356aa7fb2c6815aa2d9707171cdf9-0580b6e5bb3d6f77704cf0059c3159758630ebc4225ab4ac2cea25fcd1143f7c-56e2f2a6-03dd-4b7b-be83-57fab89230f7.webp",
+      "sha256": "0580b6e5bb3d6f77704cf0059c3159758630ebc4225ab4ac2cea25fcd1143f7c",
+      "originalSha256": "4c5ee94c58762fb1bf91ec45cd3e206f4f1356aa7fb2c6815aa2d9707171cdf9",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "pt-BR",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-pt-BR-5-88cb8806e9a20882c3a681bf2c8d09eec871bab4eeaa77c93bbb0cf891feada9-28baa67bb20da40833acc77357f3738c54004e23f533184779e137e6a917d64b-12a48921-a771-4493-b87f-17087ab768bc.webp",
+      "sha256": "28baa67bb20da40833acc77357f3738c54004e23f533184779e137e6a917d64b",
+      "originalSha256": "88cb8806e9a20882c3a681bf2c8d09eec871bab4eeaa77c93bbb0cf891feada9",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ro",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ro-1-7353876dec58873dd47e883623850cd2c1ca9788ae60e3c4b97863fd84bac1a6-a45574f04f1701e080ca30382e5071ed47621389bd0f4093d7928574ef4f48fc-ecad9b4e-840d-4759-9df5-ae3c67bb3dea.webp",
+      "sha256": "a45574f04f1701e080ca30382e5071ed47621389bd0f4093d7928574ef4f48fc",
+      "originalSha256": "7353876dec58873dd47e883623850cd2c1ca9788ae60e3c4b97863fd84bac1a6",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ro",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ro-2-880c27bd9b526aec30397aca3b0f1e73b0a3531dab74011db366aa82c9e2abf5-8e92c0e3001d78423716369ffd315bf39a8b1ee780d35c668fca1f5a51310b6e-2de194df-f988-44fe-ad1c-440de0c590b0.webp",
+      "sha256": "8e92c0e3001d78423716369ffd315bf39a8b1ee780d35c668fca1f5a51310b6e",
+      "originalSha256": "880c27bd9b526aec30397aca3b0f1e73b0a3531dab74011db366aa82c9e2abf5",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ro",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ro-3-e8514a290a56ad041646ed7b12f43c265860e38c4ae23cd75e80a7cde10a3053-0d7c9de5efc512f32166ef2f1e362c59e30d3c24485f7c05d42f52b0140628e2-64d40419-1666-4643-a9c9-0d78c682a540.webp",
+      "sha256": "0d7c9de5efc512f32166ef2f1e362c59e30d3c24485f7c05d42f52b0140628e2",
+      "originalSha256": "e8514a290a56ad041646ed7b12f43c265860e38c4ae23cd75e80a7cde10a3053",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ro",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ro-4-098bd363a7976d82b45615205ee45eaa24002659e4984e8e49c23dcc8a65b400-ecfd1280d1a986cd16caccb6b23e36645b81fa6cac64b2b9c3c2dcf8f17ac796-dea51070-8ab5-4107-8aa1-9f6d3a5403fe.webp",
+      "sha256": "ecfd1280d1a986cd16caccb6b23e36645b81fa6cac64b2b9c3c2dcf8f17ac796",
+      "originalSha256": "098bd363a7976d82b45615205ee45eaa24002659e4984e8e49c23dcc8a65b400",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ro",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ro-5-ed1ab018bc68662070a09539d053c5445e33420fa03bdfc06b92d6f3c587de4c-3aee169b7b325b7723a2fd7f977909ea610068c2e35d9a19680ffcdb3223ac70-3babe056-b88b-4c18-9e55-62cda050c7ea.webp",
+      "sha256": "3aee169b7b325b7723a2fd7f977909ea610068c2e35d9a19680ffcdb3223ac70",
+      "originalSha256": "ed1ab018bc68662070a09539d053c5445e33420fa03bdfc06b92d6f3c587de4c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ru",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ru-1-c22549aeca9a0ea941d3f9c0587dcb7f9985729955853f5dc9b1c0c6dc90d371-6768ac4d47f0474b286838d77a5a7421349edd83f7917b68b424ec4525352de5-c7274372-e49c-4f14-a40c-609d18b6ad10.webp",
+      "sha256": "6768ac4d47f0474b286838d77a5a7421349edd83f7917b68b424ec4525352de5",
+      "originalSha256": "c22549aeca9a0ea941d3f9c0587dcb7f9985729955853f5dc9b1c0c6dc90d371",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ru",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ru-2-1184e9cb06a32830b529edb7baf4c33e29e6d5d3fe4ffb7d77dc865cdc33254b-1383cd2e7a2ed703f247f4f6c38a35b94b7cf8fd574cfb5c486e49699532a058-14544de3-bc49-4e60-8268-e6f9c65aa79e.webp",
+      "sha256": "1383cd2e7a2ed703f247f4f6c38a35b94b7cf8fd574cfb5c486e49699532a058",
+      "originalSha256": "1184e9cb06a32830b529edb7baf4c33e29e6d5d3fe4ffb7d77dc865cdc33254b",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ru",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ru-3-fa11f966dfba73b0222e10f467e2d6fb2b64952c9eade9c521becb0c9de6495c-a2750fa4144191fb6d183d607a884844b25a4e94ba9ca632bfb19345137c8f15-57e7be09-2cfe-46f4-8abe-71f7b2585312.webp",
+      "sha256": "a2750fa4144191fb6d183d607a884844b25a4e94ba9ca632bfb19345137c8f15",
+      "originalSha256": "fa11f966dfba73b0222e10f467e2d6fb2b64952c9eade9c521becb0c9de6495c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ru",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ru-4-3f62bd2b1c31e88185a264a51f0615496a9ba60e9dd856a60e4714c2fa537e9d-66c19769ad5977927e84307eaf7fdef1d0b40c3107343ab5756142c74eb32b45-ec5446b6-fb60-4beb-b11a-417f93ebd08f.webp",
+      "sha256": "66c19769ad5977927e84307eaf7fdef1d0b40c3107343ab5756142c74eb32b45",
+      "originalSha256": "3f62bd2b1c31e88185a264a51f0615496a9ba60e9dd856a60e4714c2fa537e9d",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "ru",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ru-5-a9233b74f3992ebf69ccbd99e7c590dcbf63c2b86aa15c1171ec69a4116ff800-442ae6d5fbdc3dfd3f3f429ed579d9ebdbc2bd42e26ef7535f95893af26fa69a-33d22180-c8e7-472c-bd64-9cc53a31229f.webp",
+      "sha256": "442ae6d5fbdc3dfd3f3f429ed579d9ebdbc2bd42e26ef7535f95893af26fa69a",
+      "originalSha256": "a9233b74f3992ebf69ccbd99e7c590dcbf63c2b86aa15c1171ec69a4116ff800",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "sr",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sr-1-bf6ae52c65d66f3807f2ee8d2bf8c46dbffe5b4e8b36ef0065f8573242279ff3-b71cf3da5667cbeaa347e8b065fc77c3a760aebf13a0eca608698e5b84ce86ea-03067b8b-f56d-4a4f-b48b-b96628a7b37c.webp",
+      "sha256": "b71cf3da5667cbeaa347e8b065fc77c3a760aebf13a0eca608698e5b84ce86ea",
+      "originalSha256": "bf6ae52c65d66f3807f2ee8d2bf8c46dbffe5b4e8b36ef0065f8573242279ff3",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "sr",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sr-2-b617610c977276e38cd493b857e7105cd46af89e761d501abcba2af0af0fc403-83694a7a04e72de349608c4f16cda3f25e36da3ba45b5a8c9afd75b141df8688-6b23ce86-69e6-4741-a798-4c33732e73b2.webp",
+      "sha256": "83694a7a04e72de349608c4f16cda3f25e36da3ba45b5a8c9afd75b141df8688",
+      "originalSha256": "b617610c977276e38cd493b857e7105cd46af89e761d501abcba2af0af0fc403",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "sr",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sr-3-a7d369e5144c45832c3ec067aa6c546625bf055001d0ebcc88bec80f19858e1d-c04820a5a553d1cf56316aff00b9624d6448ed009cf84c47312469aacf4ff8ae-9f91730f-639d-4020-b588-d9ed4dc229af.webp",
+      "sha256": "c04820a5a553d1cf56316aff00b9624d6448ed009cf84c47312469aacf4ff8ae",
+      "originalSha256": "a7d369e5144c45832c3ec067aa6c546625bf055001d0ebcc88bec80f19858e1d",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "sr",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sr-4-e43773b8d8bf39c630c7148086b3d4ae956b81ccba3b6b91023cfbdb79bcf9d5-4b6a5a804a034496abf8d48117f503b25f97759a7853c8af6e7feda6da24bf83-32f72c04-5b43-4a59-abdd-ae5480186404.webp",
+      "sha256": "4b6a5a804a034496abf8d48117f503b25f97759a7853c8af6e7feda6da24bf83",
+      "originalSha256": "e43773b8d8bf39c630c7148086b3d4ae956b81ccba3b6b91023cfbdb79bcf9d5",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "sr",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sr-5-646725fc8fe2d504866dfae0a1534a9a0428c8483146f87269fd350a543a2db8-414ff5231f66c44c85f50232a2b012d55cc4f5b335c22001f3df7b214635c686-a4c87850-40a9-49a4-b8c6-6285d55fdb66.webp",
+      "sha256": "414ff5231f66c44c85f50232a2b012d55cc4f5b335c22001f3df7b214635c686",
+      "originalSha256": "646725fc8fe2d504866dfae0a1534a9a0428c8483146f87269fd350a543a2db8",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "sw",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sw-1-d1c761776efe241caa2fecd46d7855d8e4d7a5eef5e6fcdd98879d4f699c8d97-6ae2dd6f9a703848f1983c37b01c4d8fb5a3fc53aa2468d440da28aa400cc60d-febdeb28-f84b-45f3-8c43-42a6534d47ae.webp",
+      "sha256": "6ae2dd6f9a703848f1983c37b01c4d8fb5a3fc53aa2468d440da28aa400cc60d",
+      "originalSha256": "d1c761776efe241caa2fecd46d7855d8e4d7a5eef5e6fcdd98879d4f699c8d97",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "sw",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sw-2-15f3d4b801010f06974927aecb605b49df195fa4229391ada4d5deeee86ab2fc-afed78824422aeae5f3bc150658bef07e295f5dd63ffec513521ebb39aea1dfd-cd18b4ae-d85a-47e7-908b-a4152c756077.webp",
+      "sha256": "afed78824422aeae5f3bc150658bef07e295f5dd63ffec513521ebb39aea1dfd",
+      "originalSha256": "15f3d4b801010f06974927aecb605b49df195fa4229391ada4d5deeee86ab2fc",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "sw",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sw-3-712e56659cd46428a7ee1c8dfb2c76038ea73ea4761ef55fe7e66c7b2205fe30-2ddf1461946495ddc7fa9c24ec09f7f9dd5870ea1fd4ac2ba23ed725a945f9e7-6737b9de-614a-4dba-a085-812c58f1cd09.webp",
+      "sha256": "2ddf1461946495ddc7fa9c24ec09f7f9dd5870ea1fd4ac2ba23ed725a945f9e7",
+      "originalSha256": "712e56659cd46428a7ee1c8dfb2c76038ea73ea4761ef55fe7e66c7b2205fe30",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "sw",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sw-4-c03b9b6ab1e7ed93515b3341b867a165f949493733f60a63eadaab9dff75a813-6219af4b12721dc5b85816298e9138cff76ec39d1532ea6a3e26cd7312fc390a-e8bd26ae-f542-421b-b6b9-5b4969eb38fb.webp",
+      "sha256": "6219af4b12721dc5b85816298e9138cff76ec39d1532ea6a3e26cd7312fc390a",
+      "originalSha256": "c03b9b6ab1e7ed93515b3341b867a165f949493733f60a63eadaab9dff75a813",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "sw",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sw-5-9708df84e4a150effcfaafd4477e60c840756caaeaa4fbde143159a92fad843e-39ffc2fe3a67bcbecd9edd07c44e3e27738578afc04303bd74c37f840d69752a-41eab6fa-6cd8-438c-968d-ab8bb1736e09.webp",
+      "sha256": "39ffc2fe3a67bcbecd9edd07c44e3e27738578afc04303bd74c37f840d69752a",
+      "originalSha256": "9708df84e4a150effcfaafd4477e60c840756caaeaa4fbde143159a92fad843e",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "th",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-th-1-8ab3e47ee7f47bd61b7ad4b474051cd4ac9486246a6075acaa2f7dae7f74830d-bbbe4620ae1a6d3513e3f303709ed51683386c385382af3dbcf6bf566b6277dc-3e75e724-8051-4cc8-a357-55154d3365da.webp",
+      "sha256": "bbbe4620ae1a6d3513e3f303709ed51683386c385382af3dbcf6bf566b6277dc",
+      "originalSha256": "8ab3e47ee7f47bd61b7ad4b474051cd4ac9486246a6075acaa2f7dae7f74830d",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "th",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-th-2-f55cc8e2adb7fee6d08802e605a4ada34c805646811857e5744e410b59995b6d-abfbd41735e097ad7df26008df132e028a93117fbfb576240ead10026a0517e6-455d47aa-65eb-4ecc-a07d-e27592079f5d.webp",
+      "sha256": "abfbd41735e097ad7df26008df132e028a93117fbfb576240ead10026a0517e6",
+      "originalSha256": "f55cc8e2adb7fee6d08802e605a4ada34c805646811857e5744e410b59995b6d",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "th",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-th-3-2b12215d22c1ce4741b2aae72013bb1819533f86872a354855891fb7b759a3b9-cb74c57479d2ffae5f65b482a26915641b4ac014d63a1dc13cd162105bb75d6c-98319fc2-ac9e-4f6f-bbef-f29ca2e9c10f.webp",
+      "sha256": "cb74c57479d2ffae5f65b482a26915641b4ac014d63a1dc13cd162105bb75d6c",
+      "originalSha256": "2b12215d22c1ce4741b2aae72013bb1819533f86872a354855891fb7b759a3b9",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "th",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-th-4-2fd74ef1aeeeffb1106da4218c93f764367434d5843c5dbc14b4a9bbf2a48e6c-fdc81f40ada584aee5f425fa3cf79f8c2bff821f9d3e775b20b57c40a8387a9d-04aeaa0b-08b1-4ed7-b604-d3f67772c35f.webp",
+      "sha256": "fdc81f40ada584aee5f425fa3cf79f8c2bff821f9d3e775b20b57c40a8387a9d",
+      "originalSha256": "2fd74ef1aeeeffb1106da4218c93f764367434d5843c5dbc14b4a9bbf2a48e6c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "th",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-th-5-18cc25e83dc13983fdfd2c5c8e1063cc44a282246109d69e89f300f15406466b-5541c0da70b8c8d7fe11091cfa6940a8856c971d6567325c38a870e6e1a749be-0ead705b-e359-415a-9df1-821bd55f6681.webp",
+      "sha256": "5541c0da70b8c8d7fe11091cfa6940a8856c971d6567325c38a870e6e1a749be",
+      "originalSha256": "18cc25e83dc13983fdfd2c5c8e1063cc44a282246109d69e89f300f15406466b",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "tr",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-tr-1-87c395e22f1aa928e58bb818c6b1f7a455734cc06003e009ba20299ea2b50d39-1ef269b385d2c8880c2925a619fdf051d328972ca0758a2c2128bcaacbf467f9-112582dd-1666-40e1-8f98-ae9d9540e643.webp",
+      "sha256": "1ef269b385d2c8880c2925a619fdf051d328972ca0758a2c2128bcaacbf467f9",
+      "originalSha256": "87c395e22f1aa928e58bb818c6b1f7a455734cc06003e009ba20299ea2b50d39",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "tr",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-tr-2-6dbfbaeb312091b5cceb414acd5acf8e1018e052426c35d0aa0d2c9a825703d9-988de9e7c807e56c6990bd59fb8e9b1d477ea5457ad13a58af297eae099adfcb-1c1f53da-f0b4-412e-8e37-a1c633974382.webp",
+      "sha256": "988de9e7c807e56c6990bd59fb8e9b1d477ea5457ad13a58af297eae099adfcb",
+      "originalSha256": "6dbfbaeb312091b5cceb414acd5acf8e1018e052426c35d0aa0d2c9a825703d9",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "tr",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-tr-3-d11b209f6430e1f6e799491990a834f710ad3740f2993b53c27a5a46057b73df-dedb9423d7f15c384dbfb436476af2b6cad2b493577e38da51fdef97d92c4ef0-1db58a07-e584-4dfe-8d44-93b9347d3802.webp",
+      "sha256": "dedb9423d7f15c384dbfb436476af2b6cad2b493577e38da51fdef97d92c4ef0",
+      "originalSha256": "d11b209f6430e1f6e799491990a834f710ad3740f2993b53c27a5a46057b73df",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "tr",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-tr-4-1910f5e7129cb96ff9a9a969d3c52ad286bba089bda91758a413434a4b12fb9a-8110e402b0044569bacf702f145c9e513d6753a5e4f79d4dd2d1bc7dd4df59f4-5a7d55d0-9799-4c2f-a70d-a0ac9552b8e9.webp",
+      "sha256": "8110e402b0044569bacf702f145c9e513d6753a5e4f79d4dd2d1bc7dd4df59f4",
+      "originalSha256": "1910f5e7129cb96ff9a9a969d3c52ad286bba089bda91758a413434a4b12fb9a",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "tr",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-tr-5-ca2bb3c8182cf34e6468c0e9c6311ec72bf2867f0de04b101611aac47b2e762b-663a153d934ddfadedb0581416d03deca02c79beea3b041fa8715cd4991e5986-2b033b7d-df4f-43ae-8004-b1e54064ea80.webp",
+      "sha256": "663a153d934ddfadedb0581416d03deca02c79beea3b041fa8715cd4991e5986",
+      "originalSha256": "ca2bb3c8182cf34e6468c0e9c6311ec72bf2867f0de04b101611aac47b2e762b",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "uk",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-uk-1-a3fe463584e2c014a331d734f762ee3b4bf4e12dff195586678f7b771f128a4f-475dab2074398dd73fa8a2b65cf4401e4ec09f4df72d589a2c42340b0fbdc610-6db6263c-f148-4610-926e-32caade1a7ad.webp",
+      "sha256": "475dab2074398dd73fa8a2b65cf4401e4ec09f4df72d589a2c42340b0fbdc610",
+      "originalSha256": "a3fe463584e2c014a331d734f762ee3b4bf4e12dff195586678f7b771f128a4f",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "uk",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-uk-2-fd71a48a9e99ffaf07205c5c62a3ac123f8eba010cebe1a11f96e8493d008263-d3702819d5fc0fd4fe974818735ab7131c9dede76f29bb11f829fd3487bd20ba-54e7a1c2-f275-45e4-ac09-72de017e12b8.webp",
+      "sha256": "d3702819d5fc0fd4fe974818735ab7131c9dede76f29bb11f829fd3487bd20ba",
+      "originalSha256": "fd71a48a9e99ffaf07205c5c62a3ac123f8eba010cebe1a11f96e8493d008263",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "uk",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-uk-3-93dc7c2e220371933483d4920a20901b4c1d6e495b3df80b27cbdaf962264410-8d9dd41a368465a3709b5e21d7dd7a50ec4e9d7e96d09f67017c7e93459de9c7-f3cc8d90-ba50-4572-b4cc-9c142da2f708.webp",
+      "sha256": "8d9dd41a368465a3709b5e21d7dd7a50ec4e9d7e96d09f67017c7e93459de9c7",
+      "originalSha256": "93dc7c2e220371933483d4920a20901b4c1d6e495b3df80b27cbdaf962264410",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "uk",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-uk-4-738ffedc3ca4812a3481b14dc14a93d19303cae01bddb7387dc2415180f4da1e-e36433c80ca91a830b19196f5ac500a49785203becbd5466683410bdc3dac131-7b20e401-f12c-43ba-b30e-7021bb2a927e.webp",
+      "sha256": "e36433c80ca91a830b19196f5ac500a49785203becbd5466683410bdc3dac131",
+      "originalSha256": "738ffedc3ca4812a3481b14dc14a93d19303cae01bddb7387dc2415180f4da1e",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "uk",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-uk-5-7b1a22a8b40a6f2474e76f003ccb2a9b429ac213370473ffc9f653d2d5e50433-a6dd15411c0caed69e525dfa99671865b8096635ceb4c3380667f03ed4df21d6-b16fa13b-eebc-437d-8f8c-712d1932c76f.webp",
+      "sha256": "a6dd15411c0caed69e525dfa99671865b8096635ceb4c3380667f03ed4df21d6",
+      "originalSha256": "7b1a22a8b40a6f2474e76f003ccb2a9b429ac213370473ffc9f653d2d5e50433",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "vi",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-vi-1-f2248c0f642465a19c106945646a6b424fae99ffcca2d058d00e0fdca111446c-94741a2844bdaef49481ca7e70ef27a78d51471927502068f98a5272c5c67df6-9555be3a-023c-4700-812c-482eefb2b350.webp",
+      "sha256": "94741a2844bdaef49481ca7e70ef27a78d51471927502068f98a5272c5c67df6",
+      "originalSha256": "f2248c0f642465a19c106945646a6b424fae99ffcca2d058d00e0fdca111446c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "vi",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-vi-2-bd7de1e338ba4d6b5bc95ff4f08a27b4d05468755ba3dc5a240f7eeeb65efe9e-c43c8e1e66dc5a2708f3be6008caf24841b802c86dfed170900f4266ed5e3536-9c772169-357f-4722-a6d8-691651b7e22c.webp",
+      "sha256": "c43c8e1e66dc5a2708f3be6008caf24841b802c86dfed170900f4266ed5e3536",
+      "originalSha256": "bd7de1e338ba4d6b5bc95ff4f08a27b4d05468755ba3dc5a240f7eeeb65efe9e",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "vi",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-vi-3-34e591216669d96077695cb5707dd03dc7770e167ac82d65db9ebe5e20730693-5eda6685aac2ea00c24d012feb728b9305d3cb0ba25aeb0a662c373edbae7e23-51c6e71f-085c-41d8-852d-b0324a27bfbe.webp",
+      "sha256": "5eda6685aac2ea00c24d012feb728b9305d3cb0ba25aeb0a662c373edbae7e23",
+      "originalSha256": "34e591216669d96077695cb5707dd03dc7770e167ac82d65db9ebe5e20730693",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "vi",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-vi-4-b420b79e676cd5054c2b91ddb333491df1126ad6ed64f4d3d01fcfd970efadb1-d726937c9363c478b9f16705149b8ed935e4bc65468e43779080cc762731bf96-a90541b0-a17e-4fa3-b1da-d2c534c4d0b4.webp",
+      "sha256": "d726937c9363c478b9f16705149b8ed935e4bc65468e43779080cc762731bf96",
+      "originalSha256": "b420b79e676cd5054c2b91ddb333491df1126ad6ed64f4d3d01fcfd970efadb1",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "vi",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-vi-5-9614b1ef8278bdacdf58322a5ae429f4115fba927b1b606dd24fc735e777fe31-072efbca355b22011199f4caf72662418fa795796b7fb58ae5318b9714a131e5-a0f29911-279f-40f5-9996-e514b143002b.webp",
+      "sha256": "072efbca355b22011199f4caf72662418fa795796b7fb58ae5318b9714a131e5",
+      "originalSha256": "9614b1ef8278bdacdf58322a5ae429f4115fba927b1b606dd24fc735e777fe31",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "zh",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-1-dcea9c80af8c8db1ba74d13a463ef8ddcb3b6692c5d16f871fee35980aa73d3e-3ed1bf63e2ef535f61f5cfb2c9642a984eca60b3bffa79e2320de157e57a1edb-7a55c912-6b26-40ca-b5aa-b66a897d0581.webp",
+      "sha256": "3ed1bf63e2ef535f61f5cfb2c9642a984eca60b3bffa79e2320de157e57a1edb",
+      "originalSha256": "dcea9c80af8c8db1ba74d13a463ef8ddcb3b6692c5d16f871fee35980aa73d3e",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "zh",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-2-974a9272570c1012eeb33a7dae3db911fb1bf46c7956d97a74c10d0ee0d01986-9726123a3926c2a6054375e7a450359fe5e1b48dc139b7aa2aebe43859923ce1-2a73f31d-5e0e-4141-baa9-ebc9c28428a5.webp",
+      "sha256": "9726123a3926c2a6054375e7a450359fe5e1b48dc139b7aa2aebe43859923ce1",
+      "originalSha256": "974a9272570c1012eeb33a7dae3db911fb1bf46c7956d97a74c10d0ee0d01986",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "zh",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-3-3b7666c91c7254c177a2a08bea8eaeef70b3667dc6a29c12827dc63d06048132-a7d82a3bd9a0143df7f69409822517a8cd56ae39e5075e9af12206e35cf74fff-fdad9676-8fa3-4c00-9c3d-6a27272c9eaa.webp",
+      "sha256": "a7d82a3bd9a0143df7f69409822517a8cd56ae39e5075e9af12206e35cf74fff",
+      "originalSha256": "3b7666c91c7254c177a2a08bea8eaeef70b3667dc6a29c12827dc63d06048132",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "zh",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-4-82f31857ad7be681d06cc6dcf8b9b958a45ab8dca9121336854848182d97194c-21e527bc1d0efa8d929270564aeb8dd9f72a1c2ca30e99c88b7b7c1f0be16116-0a91f958-523f-4ce0-b776-0359637b205e.webp",
+      "sha256": "21e527bc1d0efa8d929270564aeb8dd9f72a1c2ca30e99c88b7b7c1f0be16116",
+      "originalSha256": "82f31857ad7be681d06cc6dcf8b9b958a45ab8dca9121336854848182d97194c",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "zh",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-5-4ef1945762c305c00e136a05b2404a0379a00db8b16f50db64ec1f3277b71a87-8b3739e439caa43089497df8861681515d5668da63dca3c9ec9fe771b18df15e-c3d7afda-cfde-4c38-a516-8b2321ade1d3.webp",
+      "sha256": "8b3739e439caa43089497df8861681515d5668da63dca3c9ec9fe771b18df15e",
+      "originalSha256": "4ef1945762c305c00e136a05b2404a0379a00db8b16f50db64ec1f3277b71a87",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "zh-TW",
+      "slot": 1,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-TW-1-085bf20a273b4e429ed51a334aa7ddb5ad488a58a716994122158fc158fd1ee7-6d3285b4f32123b6103e900110d081504e9102c7f90b972457d0528a9b8e7925-f8deab70-55de-4fea-94bc-707e0a339972.webp",
+      "sha256": "6d3285b4f32123b6103e900110d081504e9102c7f90b972457d0528a9b8e7925",
+      "originalSha256": "085bf20a273b4e429ed51a334aa7ddb5ad488a58a716994122158fc158fd1ee7",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "zh-TW",
+      "slot": 2,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-TW-2-6040f7ee1e8c9bf0be5d38c85498d82ee556961fda28ef3bbb7c964e846867a1-0c574ae3bfc9f26d0570d7360ad518341b311ada4dbc105ae88dac86e5dc9d59-8b13ebcb-dfac-4b67-b8df-e1c4254732ee.webp",
+      "sha256": "0c574ae3bfc9f26d0570d7360ad518341b311ada4dbc105ae88dac86e5dc9d59",
+      "originalSha256": "6040f7ee1e8c9bf0be5d38c85498d82ee556961fda28ef3bbb7c964e846867a1",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "zh-TW",
+      "slot": 3,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-TW-3-ddf7f55db8464ba971c453222392162989d2b19f65f0608668949e651d78ca6b-8778e2d3c239f7a28ad49c18fe3122bbcd7341de7b664f7460ff671186e4cbb9-1562be2a-f726-4721-ba95-226524de9b51.webp",
+      "sha256": "8778e2d3c239f7a28ad49c18fe3122bbcd7341de7b664f7460ff671186e4cbb9",
+      "originalSha256": "ddf7f55db8464ba971c453222392162989d2b19f65f0608668949e651d78ca6b",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "zh-TW",
+      "slot": 4,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-TW-4-05efc2fe9614677122841777c0a47af99087b8a10a944d8efc2d73c6aa7609f4-9b7620597ebad97c1f2da9b286a6d331186b3bd7cf267326ccc1b5480badb2c5-d1b8070c-7008-4fa3-94a0-6a976466c905.webp",
+      "sha256": "9b7620597ebad97c1f2da9b286a6d331186b3bd7cf267326ccc1b5480badb2c5",
+      "originalSha256": "05efc2fe9614677122841777c0a47af99087b8a10a944d8efc2d73c6aa7609f4",
+      "captureVisualReview": "pending"
+    },
+    {
+      "locale": "zh-TW",
+      "slot": 5,
+      "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-TW-5-5a70c0cf8a7db91d376103f2bcd8e8339c18dacd8b860f2206c53919685cf9b6-3326331f560a4d218fc1c8b33c6864b85476d10fdb4472cfe315ccc514e20107-e4fd3198-e937-4c4e-931e-180f61959070.webp",
+      "sha256": "3326331f560a4d218fc1c8b33c6864b85476d10fdb4472cfe315ccc514e20107",
+      "originalSha256": "5a70c0cf8a7db91d376103f2bcd8e8339c18dacd8b860f2206c53919685cf9b6",
+      "captureVisualReview": "pending"
+    }
+  ]
+}
