@@ -1,5 +1,4 @@
 #include <windows.h>
-#define VERSION_TEXT "1.0.0"
 
 1 RT_MANIFEST "Installer.manifest"
 

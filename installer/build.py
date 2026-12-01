@@ -16,8 +16,9 @@ PROJECT = Path(__file__).resolve().parents[1]
 SOURCE = PROJECT / "installer"
 CANDIDATE = PROJECT / "build/runtime-no-flags-20261201/candidate"
 NAME = "Volcaldera Ashfall Translation Installer"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 DIST = PROJECT / "dist" / f"installer-{VERSION}"
+REPOSITORY_URL = "https://github.com/Master1C8/VolcalderaAshfall"
 
 
 def run(*command, **kwargs):
@@ -87,7 +88,9 @@ def windows(work, config, candidate):
         "Close the game first. Requires Steam demo build 26499342.\r\n"
         "All 28 languages are installed together. Choose a language in the game.\r\n", encoding="ascii")
     obj = work / "InstallerResources.o"
-    run("x86_64-w64-mingw32-windres", "-DVERSION_MAJOR=1", "-DVERSION_MINOR=0", "-DVERSION_PATCH=0",
+    major, minor, patch = VERSION.split(".")
+    run("x86_64-w64-mingw32-windres", f"-DVERSION_MAJOR={major}", f"-DVERSION_MINOR={minor}",
+        f"-DVERSION_PATCH={patch}", f'-DVERSION_TEXT="{VERSION}"',
         "Installer.rc", "-O", "coff", "-o", obj, cwd=SOURCE / "windows")
     run("x86_64-w64-mingw32-gcc", "-std=c11", "-O2", "-Wall", "-Wextra", "-Werror", "-municode", "-mwindows",
         SOURCE / "windows/Installer.c", obj, "-o", platform / (NAME + ".exe"),
@@ -100,11 +103,24 @@ def windows(work, config, candidate):
     return archive
 
 
+def release_revision():
+    def git(*arguments):
+        return subprocess.check_output(["git", *arguments], cwd=PROJECT, text=True).strip()
+
+    if git("status", "--porcelain") or git("remote", "get-url", "origin").removesuffix(".git") != REPOSITORY_URL:
+        raise ValueError("A release build requires a clean canonical Git checkout")
+    return git("rev-parse", "HEAD")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--steam-demo", type=Path, help="clean Steam demo folder containing game/")
     parser.add_argument("--output", type=Path, default=DIST, help="new destination directory")
+    parser.add_argument("--release", action="store_true", help="embed the clean checkout revision")
     args = parser.parse_args()
+    if args.release and not args.steam_demo:
+        parser.error("--release requires --steam-demo")
+    revision = release_revision() if args.release else None
     output = args.output.resolve()
     if output.exists() or args.output.is_symlink():
         raise FileExistsError(output)
@@ -126,7 +142,14 @@ def main():
         deliver = work / "deliver"
         deliver.mkdir()
         checksums = {}
-        for archive in archives:
+        for platform, archive in zip(("windows", "macos"), archives):
+            if revision:
+                with ZipFile(archive, "a", compression=ZIP_DEFLATED) as zipped:
+                    zipped.writestr("vnrevival-release.json", json.dumps({
+                        "schemaVersion": 1, "gameSlug": "volcaldera-ashfall",
+                        "platform": platform, "version": VERSION, "repositoryUrl": REPOSITORY_URL,
+                        "sourceCommit": revision, "sourceTreeClean": True,
+                    }, indent=2) + "\n")
             size = archive.stat().st_size
             assert size < 100_000_000, (archive.name, size)
             with ZipFile(archive) as zipped:
@@ -140,7 +163,8 @@ def main():
         (deliver / "build-receipt.json").write_text(json.dumps({
             "steamBuild": config["steamBuild"], "locales": config["localeCount"],
             "baseRevision": "f873861f909895e92f0b49091b374b8ac2900e54",
-            "candidateManifest": digest(candidate / "candidate.json"), "artifacts": checksums,
+            "candidateManifest": digest(candidate / "candidate.json"), "sourceCommit": revision,
+            "artifacts": checksums,
         }, indent=2) + "\n")
         deliver.rename(output)
     print(output)
