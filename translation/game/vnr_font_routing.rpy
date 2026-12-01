@@ -64,6 +64,21 @@ init 31 python:
         return Transform(text, rotate=angle, rotate_pad=False, zoom=zoom, xoffset=xoffset,
                          yoffset=yoffset, subpixel=True, align=(0.5, 0.5))
 
+# The nameplate artwork uses a fixed vertical position. Account for the
+# different glyph heights and baselines of the name fonts used by each locale.
+define vnr_nameplate_metrics = {
+    "ar": (-17, 36),
+    "fa": (-16, 38),
+    "hi": (8, None),
+    "th": (5, None),
+    "el": (-5, None),
+    "sr": (-7, None),
+    "he": (-5, None),
+    "ko": (-5, None),
+    "zh": (-5, None),
+    "zh_TW": (-5, None),
+}
+
 # The nested continue marker can extend left of the last RTL glyph.
 # Reserve room at that edge while keeping the right edge fixed.
 define vnr_rtl_dialogue_inset = 24
