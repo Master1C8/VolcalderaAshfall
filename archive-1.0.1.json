@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "release": {
+    "url": "https://github.com/Master1C8/VolcalderaAshfall/releases/tag/v1.0.1",
+    "tag": "v1.0.1",
+    "sourceCommit": "e8a27981ac7e705ec797b5d3552c6f9915e4cabd",
+    "artifacts": {
+      "Volcaldera-Ashfall-Installer-Windows-1.0.1.zip": {
+        "sha256": "4e974b1d523845c5ea121e06066f92bcc6bb73b987380b19e336d89aac93981d",
+        "bytes": 44242276
+      },
+      "Volcaldera-Ashfall-Installer-macOS-1.0.1.zip": {
+        "sha256": "36c16619819ca2f8b43482ab13ebb421306cbebf56e303b1c994d7b5c5105a3d",
+        "bytes": 44431105
+      }
+    },
+    "locales": 28,
+    "candidateManifestSha256": "45f9dbeb55cc8cb5e1aeca530543d33074923083b9d9e40034c877fca816ba68",
+    "steamDemo": {
+      "appId": 5333400,
+      "buildId": 26499342,
+      "macOSDepotId": 5333401,
+      "macOSDepotManifestId": "6195448849601976573",
+      "requiredFileHashes": "translation/inputs.json"
+    }
+  },
+  "restoreVerification": {
+    "releaseAssetsDownloadedAndVerified": true,
+    "rebuiltFromVerifiedReleaseSourceUsingNormalBuild": true,
+    "installerConfigurationsMatch": true,
+    "installerPayloadFilesCompared": {
+      "Volcaldera-Ashfall-Installer-Windows-1.0.1.zip": 63,
+      "Volcaldera-Ashfall-Installer-macOS-1.0.1.zip": 63
+    },
+    "gameRunDuringArchiveVerification": false,
+    "steamInputVerifiedAgainstPinnedHashes": true,
+    "steamInputRedownloadTested": false
+  },
+  "priorInstallerVerification": {
+    "sourceVersion": "1.0.0",
+    "targetVersion": "1.0.1",
+    "macOS": [
+      "upgrade",
+      "rollback",
+      "repeat",
+      "restore"
+    ],
+    "Windows": [
+      "upgrade",
+      "rollback",
+      "repeat",
+      "restore"
+    ]
+  },
+  "screenshotEvidence": {
+    "baseline": "archive-manifest.json",
+    "siteReadbackAt": "2026-12-01T16:07:10.656Z",
+    "total": 143,
+    "unchangedFromBaseline": 104,
+    "changed": [
+      {
+        "locale": "zh",
+        "slot": 1,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-1-888f5a6a1b890130b7b90d4a6e87704a2bb80472595d1e1e18781295429ab45a-6612dcf03f865b4eb7b465945ecb1e8ddf5038ed359f6e674f88b279831c09f3-b03335cb-802f-471d-a59e-a7199cd837e9.webp",
+        "sha256": "6612dcf03f865b4eb7b465945ecb1e8ddf5038ed359f6e674f88b279831c09f3",
+        "originalSha256": "888f5a6a1b890130b7b90d4a6e87704a2bb80472595d1e1e18781295429ab45a",
+        "nameplateBounds": {
+          "yMin": 738,
+          "yMax": 777,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "zh",
+        "slot": 2,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-2-9ef05ac10366bb98637c8226b7ec81016d35736c6833c3bbf5744fb3c294de14-ce6daf2b5c84718238c2f81419fc2ed870ea0a619e38d40c42a8e85e5d282144-5dd41568-788b-495e-ae76-c5c9bd777eab.webp",
+        "sha256": "ce6daf2b5c84718238c2f81419fc2ed870ea0a619e38d40c42a8e85e5d282144",
+        "originalSha256": "9ef05ac10366bb98637c8226b7ec81016d35736c6833c3bbf5744fb3c294de14",
+        "nameplateBounds": {
+          "yMin": 738,
+          "yMax": 777,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "zh",
+        "slot": 3,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-3-1cb02bb42a39022da777ab2b8edf69f2c68f3aedce285abc23ec63ec85f66972-9b925ab3271cf978d4e05b0517278394014d9e58d1bf62239f952acf8bb92781-0c861b5e-4b4e-43b6-a9a1-0c457ecfebc5.webp",
+        "sha256": "9b925ab3271cf978d4e05b0517278394014d9e58d1bf62239f952acf8bb92781",
+        "originalSha256": "1cb02bb42a39022da777ab2b8edf69f2c68f3aedce285abc23ec63ec85f66972",
+        "nameplateBounds": {
+          "yMin": 738,
+          "yMax": 777,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "ko",
+        "slot": 1,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ko-1-3aab9db682ff3a55161afdb7a5efe8a6ab1e41e3b43e0a1101ceecb209bb524b-2be3178780f69ac6c01fae84ffd6b76b2e2beb8559b2867a55311c4434cfed18-a9ccabf9-26ac-42d1-bb83-0444af8e6d7b.webp",
+        "sha256": "2be3178780f69ac6c01fae84ffd6b76b2e2beb8559b2867a55311c4434cfed18",
+        "originalSha256": "3aab9db682ff3a55161afdb7a5efe8a6ab1e41e3b43e0a1101ceecb209bb524b",
+        "nameplateBounds": {
+          "yMin": 738,
+          "yMax": 777,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "ko",
+        "slot": 2,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ko-2-13af8737db88647426f2fe141656f4c044149650be6fe897882658f7b781ed6e-33e28c5ff61f665145bfa6aa0760516d22da9fa50488433ddc71cab2e748c99b-82bfec11-f7b6-4a9a-8d65-8e8c4fabd41e.webp",
+        "sha256": "33e28c5ff61f665145bfa6aa0760516d22da9fa50488433ddc71cab2e748c99b",
+        "originalSha256": "13af8737db88647426f2fe141656f4c044149650be6fe897882658f7b781ed6e",
+        "nameplateBounds": {
+          "yMin": 739,
+          "yMax": 777,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "ko",
+        "slot": 3,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ko-3-64ec42355acd8621bb18ec2b73f37c637bc4c781d89c27fa1893e5e6c419a117-a07e00a572ef8e3c843d05eb90907fb90494a4f28eab31d185318f95ab886384-aa42f507-884e-4603-8675-23aee5b4014e.webp",
+        "sha256": "a07e00a572ef8e3c843d05eb90907fb90494a4f28eab31d185318f95ab886384",
+        "originalSha256": "64ec42355acd8621bb18ec2b73f37c637bc4c781d89c27fa1893e5e6c419a117",
+        "nameplateBounds": {
+          "yMin": 739,
+          "yMax": 777,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "zh-TW",
+        "slot": 1,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-TW-1-2a62c736bc6cf85c0fd68006191f07fe769c8f9bc6b75b68548d1f0d2f0c9ee9-5a7ae82fcec0f3233ec85b35ff72c77d924616aa9b78cdada15d58bb8db4bf5c-b5258b20-bd16-43f1-85b8-4ae5ec85d31d.webp",
+        "sha256": "5a7ae82fcec0f3233ec85b35ff72c77d924616aa9b78cdada15d58bb8db4bf5c",
+        "originalSha256": "2a62c736bc6cf85c0fd68006191f07fe769c8f9bc6b75b68548d1f0d2f0c9ee9",
+        "nameplateBounds": {
+          "yMin": 738,
+          "yMax": 777,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "zh-TW",
+        "slot": 2,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-TW-2-a23491f84f03dcdc2882e202e78824ae42c0ecd127dfee6dede92b8ec2087a75-9417cc94b98fa7ebc13bbadffaf88f3ba9241ba52bf2002fde2719618edecae5-663ad8de-cc23-41f8-936a-5c4bad9f5e99.webp",
+        "sha256": "9417cc94b98fa7ebc13bbadffaf88f3ba9241ba52bf2002fde2719618edecae5",
+        "originalSha256": "a23491f84f03dcdc2882e202e78824ae42c0ecd127dfee6dede92b8ec2087a75",
+        "nameplateBounds": {
+          "yMin": 738,
+          "yMax": 777,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "zh-TW",
+        "slot": 3,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-zh-TW-3-dd4fa39cbd45c4e69cda2ba158c1486ca71f8f27f812a48cf262b3619f56addd-1e582a419db6f6e622a377598bbfbc24890f7efc8b45247cae2f594f8da05a02-a842dfaa-1c22-418d-b68f-d56e75624aaa.webp",
+        "sha256": "1e582a419db6f6e622a377598bbfbc24890f7efc8b45247cae2f594f8da05a02",
+        "originalSha256": "dd4fa39cbd45c4e69cda2ba158c1486ca71f8f27f812a48cf262b3619f56addd",
+        "nameplateBounds": {
+          "yMin": 738,
+          "yMax": 777,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "th",
+        "slot": 1,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-th-1-62c78fdd173b38165faf025098993b2772c00dc81f078532975d40ca68d5b574-51520e647a0c5ab6c2d19b51a406a32dec74ad6b5baeb63fc75cecbaf262e4d2-2f568a1f-a692-4ec3-84bc-720df785e960.webp",
+        "sha256": "51520e647a0c5ab6c2d19b51a406a32dec74ad6b5baeb63fc75cecbaf262e4d2",
+        "originalSha256": "62c78fdd173b38165faf025098993b2772c00dc81f078532975d40ca68d5b574",
+        "nameplateBounds": {
+          "yMin": 740,
+          "yMax": 776,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "th",
+        "slot": 2,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-th-2-31ee5937b1f02d77eb50f120b3ec8d50524d8248301c32e993f8427272259bf4-ab399c126d2d1309ece9c3937c464037bfd02c99dc2bb22ad3389d3624102750-29daee89-4db9-4dd9-86c7-2e610684fd27.webp",
+        "sha256": "ab399c126d2d1309ece9c3937c464037bfd02c99dc2bb22ad3389d3624102750",
+        "originalSha256": "31ee5937b1f02d77eb50f120b3ec8d50524d8248301c32e993f8427272259bf4",
+        "nameplateBounds": {
+          "yMin": 736,
+          "yMax": 776,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "th",
+        "slot": 3,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-th-3-9f8767cd7493c4bfe992717fc98e8096fb80412b29e435fe2fa44f7c8e7f2b21-0ee960f6d7a70286a71f3a06bab162f5f8e8806c0012c457671913034acd1948-a112d1b1-197f-419a-9ad5-685ef0c3b54a.webp",
+        "sha256": "0ee960f6d7a70286a71f3a06bab162f5f8e8806c0012c457671913034acd1948",
+        "originalSha256": "9f8767cd7493c4bfe992717fc98e8096fb80412b29e435fe2fa44f7c8e7f2b21",
+        "nameplateBounds": {
+          "yMin": 736,
+          "yMax": 776,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "ar",
+        "slot": 1,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-1-3ad48fc954eabd26cc287d3a8bd6512441df5ece37f090e1f4cecba8786ca741-3a4db541a2179b40b46497f0ebfd4e1b23b2d73861fa8a0537d0ac3498abe42d-5fb8949a-909e-4210-adb7-3df6c734d98d.webp",
+        "sha256": "3a4db541a2179b40b46497f0ebfd4e1b23b2d73861fa8a0537d0ac3498abe42d",
+        "originalSha256": "3ad48fc954eabd26cc287d3a8bd6512441df5ece37f090e1f4cecba8786ca741",
+        "nameplateBounds": {
+          "yMin": 734,
+          "yMax": 774,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "ar",
+        "slot": 2,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-2-18e750a59ade128dd5e7261819efcf0989c9e4e310971fbc6985c64618d7e145-c0ea845edcec6af1d6bcc0d5b601a57f2cca78811b8f1b5c313af0b0bf8dc068-ee61e677-451f-4d49-94cc-df811e67a52e.webp",
+        "sha256": "c0ea845edcec6af1d6bcc0d5b601a57f2cca78811b8f1b5c313af0b0bf8dc068",
+        "originalSha256": "18e750a59ade128dd5e7261819efcf0989c9e4e310971fbc6985c64618d7e145",
+        "nameplateBounds": {
+          "yMin": 747,
+          "yMax": 766,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "ar",
+        "slot": 3,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-3-276ee33f2ba039b157c53975de7f6853a7fc70f96dea8c3e770f4edd67b28050-d2040e58a9753fc1f14611d43ba2f68166447dc887984e6cb08b3e4f092479bd-35effacc-c71b-48e8-b7cd-31dd0916f818.webp",
+        "sha256": "d2040e58a9753fc1f14611d43ba2f68166447dc887984e6cb08b3e4f092479bd",
+        "originalSha256": "276ee33f2ba039b157c53975de7f6853a7fc70f96dea8c3e770f4edd67b28050",
+        "nameplateBounds": {
+          "yMin": 747,
+          "yMax": 766,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "ar",
+        "slot": 4,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-4-fa73e7314f20121d6ca4f02d80036f2bef04b2bb95859cc37789e7bf523ce782-e16191f9412fde8f392fb0995542e8fc32e320adab8af31ac836a1e06ba85e3e-f55bb8d2-9f14-45e9-97ce-2c2044c2b888.webp",
+        "sha256": "e16191f9412fde8f392fb0995542e8fc32e320adab8af31ac836a1e06ba85e3e",
+        "originalSha256": "fa73e7314f20121d6ca4f02d80036f2bef04b2bb95859cc37789e7bf523ce782"
+      },
+      {
+        "locale": "ar",
+        "slot": 5,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-5-862f5b82a6df081c842cfad18d4d2bb7e9a8ddb4807a5015f230b1db68963803-0f297334ccd7c6737213957fce6285db0837dc99586138b970e4a8304be6ab15-8eb25941-53b4-4e1a-8bd1-5897cd0f98df.webp",
+        "sha256": "0f297334ccd7c6737213957fce6285db0837dc99586138b970e4a8304be6ab15",
+        "originalSha256": "862f5b82a6df081c842cfad18d4d2bb7e9a8ddb4807a5015f230b1db68963803"
+      },
+      {
+        "locale": "ar",
+        "slot": 6,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-ar-6-23482d23f81364eda32cbe68d974e6a1466440d84f1d360baa73f151ea1a953d-99c584a59470bc1db6269accbfb791ebe2cd0b971d12128f433377d457b16190-46f8e33d-9196-4bee-a777-2dc3cab0e7dc.webp",
+        "sha256": "99c584a59470bc1db6269accbfb791ebe2cd0b971d12128f433377d457b16190",
+        "originalSha256": "23482d23f81364eda32cbe68d974e6a1466440d84f1d360baa73f151ea1a953d",
+        "nameplateBounds": {
+          "yMin": 735,
+          "yMax": 766,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "fa",
+        "slot": 1,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-1-a983e91e20305d0f661744e04c1b74c357317b13b5e30d5a750fab11004126a6-c2b98138fb69155a2a8cc68d5ab35269d4bf768614ad578fc099f1d0b3fc258f-5ca99e5e-466b-4195-91fe-d9163b587ad8.webp",
+        "sha256": "c2b98138fb69155a2a8cc68d5ab35269d4bf768614ad578fc099f1d0b3fc258f",
+        "originalSha256": "a983e91e20305d0f661744e04c1b74c357317b13b5e30d5a750fab11004126a6",
+        "nameplateBounds": {
+          "yMin": 739,
+          "yMax": 772,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "fa",
+        "slot": 2,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-2-83d47d5cf8b55afe66ffd02cc731d2ef42326685d29d81745292a89152b5a6de-334b6ffae37770ead99b4dd4e7dc12909d223ab6fdcc3e6364c84f0a9c690c5a-8d8c2238-c96d-4a31-bcc7-ba8151d3316e.webp",
+        "sha256": "334b6ffae37770ead99b4dd4e7dc12909d223ab6fdcc3e6364c84f0a9c690c5a",
+        "originalSha256": "83d47d5cf8b55afe66ffd02cc731d2ef42326685d29d81745292a89152b5a6de",
+        "nameplateBounds": {
+          "yMin": 744,
+          "yMax": 771,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "fa",
+        "slot": 3,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-3-17fdd498095b7743049d5f9c0d2cef9219cf375312099f6ea5073b3dda0eef95-32ab560cc24eefacdc6612e881d65c1f5c3225f2ca6d48ba7f74770b42c70a9a-2403d4e6-aed9-4312-9d88-d57ccfd8ec5b.webp",
+        "sha256": "32ab560cc24eefacdc6612e881d65c1f5c3225f2ca6d48ba7f74770b42c70a9a",
+        "originalSha256": "17fdd498095b7743049d5f9c0d2cef9219cf375312099f6ea5073b3dda0eef95",
+        "nameplateBounds": {
+          "yMin": 744,
+          "yMax": 771,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "fa",
+        "slot": 4,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-4-da144f7f5c16e49e28ba7ca8b382c69a86099763de217b9b02199eb35c88f5ce-b80511f75513119ed62b332af23732839e4fe01661dad3030c0824b277632b11-46a9546c-a17c-4abe-8938-8a4ee0d5ff70.webp",
+        "sha256": "b80511f75513119ed62b332af23732839e4fe01661dad3030c0824b277632b11",
+        "originalSha256": "da144f7f5c16e49e28ba7ca8b382c69a86099763de217b9b02199eb35c88f5ce"
+      },
+      {
+        "locale": "fa",
+        "slot": 5,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-5-c12cd7edf9778afc6351710225849b37c4fe2108ddef1ba2fc588e1e454748e0-f4f6023f80dcb86423f4cf45eebb0333fbc60edeb865cd28a0372274b64fb038-3ceb5b8e-582f-4e92-bca7-924231c3f8dc.webp",
+        "sha256": "f4f6023f80dcb86423f4cf45eebb0333fbc60edeb865cd28a0372274b64fb038",
+        "originalSha256": "c12cd7edf9778afc6351710225849b37c4fe2108ddef1ba2fc588e1e454748e0"
+      },
+      {
+        "locale": "fa",
+        "slot": 6,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-fa-6-0dc0469312dbf26e966e4b375ea177a9e6bae825c13590ca8544dd05cf03c712-39a5392d708864b106a61371ce90833e62c38a50958feb74011e459711da5efd-3cf8ee8a-e501-4753-8fa5-b0113f967b85.webp",
+        "sha256": "39a5392d708864b106a61371ce90833e62c38a50958feb74011e459711da5efd",
+        "originalSha256": "0dc0469312dbf26e966e4b375ea177a9e6bae825c13590ca8544dd05cf03c712",
+        "nameplateBounds": {
+          "yMin": 738,
+          "yMax": 771,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "hi",
+        "slot": 1,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hi-1-37cff70c65fc48115952ca45b7ceeb1acf1357f0ba6110691641fc7cad144c10-cb49291cee86712f0e5c2927b6a08ba288f57e71e0aaea550c6cb9ee90e8edf1-dc392c41-b867-4142-ac97-9d3fe0986201.webp",
+        "sha256": "cb49291cee86712f0e5c2927b6a08ba288f57e71e0aaea550c6cb9ee90e8edf1",
+        "originalSha256": "37cff70c65fc48115952ca45b7ceeb1acf1357f0ba6110691641fc7cad144c10",
+        "nameplateBounds": {
+          "yMin": 736,
+          "yMax": 775,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "hi",
+        "slot": 2,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hi-2-be72f7e488af4c2d307db2948daeb1a2909d3012d35cc19ab9696e48c56ad22e-ff644f74adaed1df9690f4400de79b244e6648b9043109c4382e3144ba071f6d-8f591ed0-02c8-49d8-89bd-ae2f4c259bc5.webp",
+        "sha256": "ff644f74adaed1df9690f4400de79b244e6648b9043109c4382e3144ba071f6d",
+        "originalSha256": "be72f7e488af4c2d307db2948daeb1a2909d3012d35cc19ab9696e48c56ad22e",
+        "nameplateBounds": {
+          "yMin": 736,
+          "yMax": 774,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "hi",
+        "slot": 3,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-hi-3-739be720103d7a9e73af1a4ad3e79d5e828bae6a1c9a8825fcb737d56274e98f-4f8c67762b5e7cc43969fcfa202e20ca8ca8398920a2f17fb4427552e6e874f1-61ecba80-8162-48b0-be44-e019842649ed.webp",
+        "sha256": "4f8c67762b5e7cc43969fcfa202e20ca8ca8398920a2f17fb4427552e6e874f1",
+        "originalSha256": "739be720103d7a9e73af1a4ad3e79d5e828bae6a1c9a8825fcb737d56274e98f",
+        "nameplateBounds": {
+          "yMin": 736,
+          "yMax": 774,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "el",
+        "slot": 1,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-el-1-53d0822c2f98b9c5ccb8977e96fbc11174efbce3a79e0058fc6bc138ca606695-4028d657d589e1aedf3a9c747b76666ce2143be23d81dfb30fd575b50dbfa498-a3eb99ee-bd08-4546-b09e-71fde10d21e0.webp",
+        "sha256": "4028d657d589e1aedf3a9c747b76666ce2143be23d81dfb30fd575b50dbfa498",
+        "originalSha256": "53d0822c2f98b9c5ccb8977e96fbc11174efbce3a79e0058fc6bc138ca606695",
+        "nameplateBounds": {
+          "yMin": 735,
+          "yMax": 770,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "el",
+        "slot": 2,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-el-2-36524de494aac3d9de1c259711de9749253ffb7c8294d1fe03f3686ba28d29d0-b735b64996eecb79d600b3b736a3a737a05c7ddc3c3e40f9ad73c47295dde291-5b5d913b-08c4-4c1c-905f-de6ebefe4aef.webp",
+        "sha256": "b735b64996eecb79d600b3b736a3a737a05c7ddc3c3e40f9ad73c47295dde291",
+        "originalSha256": "36524de494aac3d9de1c259711de9749253ffb7c8294d1fe03f3686ba28d29d0",
+        "nameplateBounds": {
+          "yMin": 735,
+          "yMax": 779,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "el",
+        "slot": 3,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-el-3-b3a417441d35c2bfd92bb4771e5f46d7b1f20da08000d8630957309fce040458-75a20956f66b1d721310baf3af970de09efc845621af29d4baf2ce66a144cc6e-5bddcc44-63d0-47b4-b569-7f02f2d9bc71.webp",
+        "sha256": "75a20956f66b1d721310baf3af970de09efc845621af29d4baf2ce66a144cc6e",
+        "originalSha256": "b3a417441d35c2bfd92bb4771e5f46d7b1f20da08000d8630957309fce040458",
+        "nameplateBounds": {
+          "yMin": 735,
+          "yMax": 779,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "sr",
+        "slot": 1,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sr-1-98c7aa01eb21ab930c37278bbb4bf33b2f71cdb790dafed0efa9db058dff7ff0-8110c83efd919b90d3ff642b4e88ba0008687e7909beef31a45f8861907da6e1-18054f14-c30b-4c42-ac8a-d36f8c505cfb.webp",
+        "sha256": "8110c83efd919b90d3ff642b4e88ba0008687e7909beef31a45f8861907da6e1",
+        "originalSha256": "98c7aa01eb21ab930c37278bbb4bf33b2f71cdb790dafed0efa9db058dff7ff0",
+        "nameplateBounds": {
+          "yMin": 737,
+          "yMax": 765,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "sr",
+        "slot": 2,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sr-2-d5cdb5217da322ee357b52c70104994b3fb5ebc7afda2b673b51cae744e506cb-53c996f69d4cc5a02aaffd1a73c953e672e791834be30f107aaf10f603dc6a60-1828462d-79fe-49d1-82bd-e173ff009316.webp",
+        "sha256": "53c996f69d4cc5a02aaffd1a73c953e672e791834be30f107aaf10f603dc6a60",
+        "originalSha256": "d5cdb5217da322ee357b52c70104994b3fb5ebc7afda2b673b51cae744e506cb",
+        "nameplateBounds": {
+          "yMin": 737,
+          "yMax": 779,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "sr",
+        "slot": 3,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-sr-3-5d7ed2e67306ead807c073872159da909cd1beeaa5902cf1cc0c27931dd7256e-4790fbdc27bbefb396fdb87e01eeead337a3950f5dd2f6c657d8f1521806acf5-4b0cd391-a53f-44e5-b7c6-5a37debed5f2.webp",
+        "sha256": "4790fbdc27bbefb396fdb87e01eeead337a3950f5dd2f6c657d8f1521806acf5",
+        "originalSha256": "5d7ed2e67306ead807c073872159da909cd1beeaa5902cf1cc0c27931dd7256e",
+        "nameplateBounds": {
+          "yMin": 737,
+          "yMax": 779,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "he",
+        "slot": 1,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-1-b800a6c128141a344142d96c43bc9fdd2b19a8458ebdf9e93574e827f8ba4b6d-5fc7eff8b2dad6087753588069321c09e6f5fa9c37a54448d666243a5f876f16-9a612dce-32bb-4e4b-a1a4-f11f7ac18c6a.webp",
+        "sha256": "5fc7eff8b2dad6087753588069321c09e6f5fa9c37a54448d666243a5f876f16",
+        "originalSha256": "b800a6c128141a344142d96c43bc9fdd2b19a8458ebdf9e93574e827f8ba4b6d",
+        "nameplateBounds": {
+          "yMin": 744,
+          "yMax": 778,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "he",
+        "slot": 2,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-2-decb27b015bd8fa0d84a52d2307b39d38921147bfe5ef3504d2f8bbff19b5eef-7617c41bd6ea49e1561e69f31e2b15e1d7bcc6c46de461892eea1c798ed214e7-e99946ab-2d45-43be-9c11-da407d4bb169.webp",
+        "sha256": "7617c41bd6ea49e1561e69f31e2b15e1d7bcc6c46de461892eea1c798ed214e7",
+        "originalSha256": "decb27b015bd8fa0d84a52d2307b39d38921147bfe5ef3504d2f8bbff19b5eef",
+        "nameplateBounds": {
+          "yMin": 744,
+          "yMax": 770,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "he",
+        "slot": 3,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-3-b84e2bffb373c9364613057291609870a5507bfd4cda286b7de829f0780c343f-0b270ce8635751ef969a9198efddf9c7d62074084f25d75c912d8fe44aefc093-184180c4-c351-4f22-8211-2ef5d4f94681.webp",
+        "sha256": "0b270ce8635751ef969a9198efddf9c7d62074084f25d75c912d8fe44aefc093",
+        "originalSha256": "b84e2bffb373c9364613057291609870a5507bfd4cda286b7de829f0780c343f",
+        "nameplateBounds": {
+          "yMin": 744,
+          "yMax": 770,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      },
+      {
+        "locale": "he",
+        "slot": 4,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-4-51e370b5cee0e9ad058566456edd19e15386bd75ef18dc6436a7b07b7c0968de-6eb565b24b3238df2813bb424b8a5789030801050ae1a2b980274538504a396c-d834d735-f116-4be1-9e76-9341927bd1b3.webp",
+        "sha256": "6eb565b24b3238df2813bb424b8a5789030801050ae1a2b980274538504a396c",
+        "originalSha256": "51e370b5cee0e9ad058566456edd19e15386bd75ef18dc6436a7b07b7c0968de"
+      },
+      {
+        "locale": "he",
+        "slot": 5,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-5-50cf3ceb6a29069d0ba18771844dff840db357b573fe85b47d53b5aeba03d847-cc2a08de8b0a7e268bfe319bd27266530ef0f6f8e352fb35d1bd44f2da4d1437-ad86743b-ce0a-4f5b-8fac-c970c86cd3c7.webp",
+        "sha256": "cc2a08de8b0a7e268bfe319bd27266530ef0f6f8e352fb35d1bd44f2da4d1437",
+        "originalSha256": "50cf3ceb6a29069d0ba18771844dff840db357b573fe85b47d53b5aeba03d847"
+      },
+      {
+        "locale": "he",
+        "slot": 6,
+        "url": "https://vnrevival.fun/api/media/file/screenshot-webp-v1-he-6-fe516ee66950ce6082cb1839fba76c11801babc9cda7d75474496556b20440b6-e0408ecd4694f65d1002d197db1d485426a913e385fedae6baa4d6da2781c72b-f4504ecd-904a-49e2-804a-1581f4976b4b.webp",
+        "sha256": "e0408ecd4694f65d1002d197db1d485426a913e385fedae6baa4d6da2781c72b",
+        "originalSha256": "fe516ee66950ce6082cb1839fba76c11801babc9cda7d75474496556b20440b6",
+        "nameplateBounds": {
+          "yMin": 737,
+          "yMax": 778,
+          "outsidePixels": 0,
+          "borderPixels": 0
+        }
+      }
+    ],
+    "nameplateBoundsChecked": 33,
+    "fullVisualReviewAtReadback": "pending"
+  },
+  "steamDiscussion": "https://steamcommunity.com/app/5274420/discussions/0/563675011759668699/"
+}
